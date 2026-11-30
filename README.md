@@ -1,4 +1,4 @@
-## Updated on 2026-11-29
+## Updated on 2026-11-30
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,7 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-11-26 | **DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation** | Xiangming Li, Shijie Zhu, Kai Zhang, Bencheng Yan, Chuan Yu, Jian Xu | [Link](https://arxiv.org/abs/2611.35395) | N/A |
 | 2026-11-25 | **Grounding User Preferences in Shared Multimodal Concepts for Recommendation** | Ao Xu, Jinhui Huang, Wenqiang Tang, Tiehua Mei, Hongru Hou, Hengrui Chen, Jiaqing Liang, Deqing Yang | [Link](https://arxiv.org/abs/2611.34436) | N/A |
 | 2026-11-25 | **Calibration of Neuromusculoskeletal Models Using Differentiable Physics: Recommendations for Improving Model Accuracy** | Philip Sanderink, Yingfan Zhou, Shuzhen Luo, Cheng Fang | [Link](https://arxiv.org/abs/2611.34428) | N/A |
 | 2026-11-25 | **RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters** | Kenta Oku | [Link](https://arxiv.org/abs/2611.34330) | N/A |
