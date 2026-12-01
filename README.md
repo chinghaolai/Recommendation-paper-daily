@@ -1,4 +1,4 @@
-## Updated on 2026-11-30
+## Updated on 2026-12-01
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,12 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-11-27 | **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation** | Katherine Tieu, Dongqi Fu, Si Zhang, Hanqing Zeng, Chenglin Wei, Yinglong Xia, Hong Li, Jingrui He | [Link](https://arxiv.org/abs/2611.37093) | N/A |
+| 2026-11-27 | **MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services** | Yingbin Mo, Wenjia Yi, Qihang Li, Peng Zhang, Xiuqi Zheng, Jialu Wang, Tao Feng, Qingsong Hua, Wei Lin | [Link](https://arxiv.org/abs/2611.36946) | N/A |
+| 2026-11-26 | **WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits** | Xu Huang, Jiawei Feng, Hongzheng Qin, Jiancan Wu | [Link](https://arxiv.org/abs/2611.36398) | N/A |
+| 2026-11-26 | **Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation** | Yufei Ye, Jiaxin Deng, Xingmei Wang, Yingzhi He, Jian Liang, Ruiming Tang, Cheng Luo, Hao Wang, Defu Lian, Enhong Chen | [Link](https://arxiv.org/abs/2611.36031) | N/A |
+| 2026-11-26 | **Experience-Driven Online Learning for Agentic Recommender Systems** | Xin Xia, Junliang Yu, Min Gao, Hongzhi Yin, Shane Culpepper | [Link](https://arxiv.org/abs/2611.36008) | N/A |
+| 2026-11-26 | **When Popularity Fails: Fair and Equitable Long-Tail Recommendation with Fairness-Constrained Learning** | Subham Raj, Prateek, Sriparna Saha, Brijraj Singh, Niranjan Pedanekar | [Link](https://arxiv.org/abs/2611.35573) | N/A |
 | 2026-11-26 | **DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation** | Xiangming Li, Shijie Zhu, Kai Zhang, Bencheng Yan, Chuan Yu, Jian Xu | [Link](https://arxiv.org/abs/2611.35395) | N/A |
 | 2026-11-25 | **Grounding User Preferences in Shared Multimodal Concepts for Recommendation** | Ao Xu, Jinhui Huang, Wenqiang Tang, Tiehua Mei, Hongru Hou, Hengrui Chen, Jiaqing Liang, Deqing Yang | [Link](https://arxiv.org/abs/2611.34436) | N/A |
 | 2026-11-25 | **Calibration of Neuromusculoskeletal Models Using Differentiable Physics: Recommendations for Improving Model Accuracy** | Philip Sanderink, Yingfan Zhou, Shuzhen Luo, Cheng Fang | [Link](https://arxiv.org/abs/2611.34428) | N/A |
