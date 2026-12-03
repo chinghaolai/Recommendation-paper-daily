@@ -2,11 +2,31 @@
 layout: default
 ---
 
-## Updated on 2026-12-02
+## Updated on 2026-12-03
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-01 | **Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study** | T. V. Afanasieva | [Link](https://arxiv.org/abs/2612.01939) | N/A |
+| 2026-12-01 | **BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation** | Yang Cao, Wei Zhang | [Link](https://arxiv.org/abs/2612.01761) | N/A |
+| 2026-12-01 | **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation** | Ruifeng Ren, Shaojie Zhu, Yudong Li, Jingsen Zhang, Yong Liu, Chengxiang Zhuo, Zang Li | [Link](https://arxiv.org/abs/2612.01649) | N/A |
+| 2026-12-01 | **Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation** | Jinfeng Xu, Zheyu Chen, Ziyue Peng, Shuo Yang, Jinze Li, Jian Chen, Wenhao Yuan, Shujie Li, Victor Leung | [Link](https://arxiv.org/abs/2612.01572) | N/A |
+| 2026-12-01 | **Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation** | Cong Xu, Zihan Liao, Lingxiao Wei, Jun Wang, Wei Zhang | [Link](https://arxiv.org/abs/2612.01219) | N/A |
+| 2026-12-01 | **Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation** | Wei Yang, Zihan Lin, Zhishan Jiang, Yiqun Chen, Yu Xia, Rui Zhong, Jiaxin Mao, Cheng Chen, Huan Ren | [Link](https://arxiv.org/abs/2612.01134) | N/A |
+| 2026-12-01 | **The Limits of Recommender Systems** | Mingsheng Zhang | [Link](https://arxiv.org/abs/2612.00886) | N/A |
+| 2026-12-01 | **From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography** | Zhichao Yang, Tianjiao Gu, Zhixuan Yan, Leida Li, Xiangfei Sheng, Pengfei Chen, Giuseppe Valenzise | [Link](https://arxiv.org/abs/2612.00832) | N/A |
+| 2026-11-30 | **From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation** | Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao, Shuo Shang | [Link](https://arxiv.org/abs/2611.41578) | N/A |
+| 2026-11-30 | **LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation** | Yixuan Xu, Yuheng Chen, Fan Zhang, Hailin Liu, Zhixi Xiong, Chao Yang, Yang Xiang, Chenji Pan, Can Yang | [Link](https://arxiv.org/abs/2611.41409) | N/A |
+| 2026-11-30 | **Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation** | Jingyu Li, Chenhao He, Qiuyi Xin, Pengcheng Zhang | [Link](https://arxiv.org/abs/2611.41084) | N/A |
+| 2026-11-30 | **Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck** | Danil Gusak, Evgeny Frolov | [Link](https://arxiv.org/abs/2611.40864) | N/A |
+| 2026-11-30 | **CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation** | Daewon Gwak, Jaehyun Park, Hanvit Lee, Gyuwon Je, Jinhong Jung | [Link](https://arxiv.org/abs/2611.40811) | N/A |
+| 2026-11-30 | **Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation** | Junxiang Zeng, Haopeng Jin, Bingkang Shi, Tao Yu, Yifei Ma, Tianyu Zong, Zhenyu Guan, Hao Liu, Hongzhu Yi | [Link](https://arxiv.org/abs/2611.40810) | N/A |
+| 2026-11-30 | **Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?** | Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu | [Link](https://arxiv.org/abs/2611.40349) | N/A |
+| 2026-11-30 | **ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems** | Hongru Hou, Denghui Geng, Jinhui Huang, Zixi Liu, Zhitao Yin, Tiehua Mei, Weiyuan Li, Ao Xu, Hengrui Chen, Ganlin Xu, Jiaqing Liang, Deqing Yang | [Link](https://arxiv.org/abs/2611.40294) | N/A |
+| 2026-11-29 | **Explainability-Guided History Distillation for Efficient Sequential Recommendation** | Akash Pandey, Addrish Roy, Kanisha Shah, Akshat Shreemali, Dwipam Katariya, Swapnil Shinde, Amanda Ding, Kalanand Mishra, Pranab Mohanty | [Link](https://arxiv.org/abs/2611.40045) | N/A |
+| 2026-11-29 | **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** | Yibiao Wei, Jie Zou, Weikang Guo, Xiao Ao, Chaoning Zhang, Yang Yang, Heng Tao Shen | [Link](https://arxiv.org/abs/2611.39580) | N/A |
+| 2026-11-28 | **Towards Explainability with a Multi-Branch Gated and Cross-Attention Hybrid Rating Predictor Recommender System** | Sina Heydari, Amirreza Abbasi, Mohsen Hooshmand, Amirhossein Dadashzadeh Taromi | [Link](https://arxiv.org/abs/2611.39145) | N/A |
+| 2026-11-28 | **SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets** | Juan Manuel Castillo Pinto | [Link](https://arxiv.org/abs/2611.38795) | N/A |
 | 2026-11-27 | **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation** | Katherine Tieu, Dongqi Fu, Si Zhang, Hanqing Zeng, Chenglin Wei, Yinglong Xia, Hong Li, Jingrui He | [Link](https://arxiv.org/abs/2611.37093) | N/A |
 | 2026-11-27 | **MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services** | Yingbin Mo, Wenjia Yi, Qihang Li, Peng Zhang, Xiuqi Zheng, Jialu Wang, Tao Feng, Qingsong Hua, Wei Lin | [Link](https://arxiv.org/abs/2611.36946) | N/A |
 | 2026-11-26 | **WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits** | Xu Huang, Jiawei Feng, Hongzheng Qin, Jiancan Wu | [Link](https://arxiv.org/abs/2611.36398) | N/A |

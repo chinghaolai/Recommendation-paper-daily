@@ -26058,6 +26058,226 @@
             "abstract": "Recommendation systems play a critical role in modern digital platforms but often exhibit strong popularity bias, where a small subset of highly popular items dominates user exposure while the majority remain underrepresented. This imbalance limits content diversity and raises fairness concerns, as items from minority creators or niche communities frequently fall in the long tail. Existing long-tail and fairness-aware methods are typically developed independently and address bias only after representations have been learned from skewed interaction logs. We propose Fairness-Aware Biased User History Synthesis (FA-BUHS), a framework that integrates fairness constraints directly into the user history synthesis process, intervening before biased representations can form. Our fairness-constrained sampling strategy generates synthetic interaction histories that balance long-tail exposure with demographic group representation, enabling the model to learn user embeddings from a more equitable distribution. We further incorporate conditional adversarial debiasing to remove demographic leakage from latent embeddings while preserving collaborative filtering signals. Evaluated on MovieLens-1M and BookCrossing against long-tail, causal, and fairness-aware baselines, FA-BUHS improves tail-item NDCG@10 by up to 69.8\\% and demographic parity by over 100\\%, showing that upstream fairness-aware synthesis can jointly address popularity bias and fairness without sacrificing recommendation quality.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.01939": {
+            "title": "Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study",
+            "authors": "T. V. Afanasieva",
+            "first_author": "T. V. Afanasieva",
+            "url": "https://arxiv.org/abs/2612.01939",
+            "pdf_url": "https://arxiv.org/abs/2612.01939",
+            "publish_date": "2026-12-01",
+            "abstract": "Health recommender systems (HRS) that address patients and lay users directly must produce recommendations that are not only relevant but clinically safe and explainable, often for users with little or no interaction history. The recommender-systems literature offers three formulations of the recommendation task - rating prediction, learning to rank, and semantic search in a knowledge model - but they are usually described with incompatible notation and evaluated with different criteria, which makes it hard to decide how to combine them in a patient-oriented system. This paper makes three contributions. First, we restate the three formulations in a single notation and compare their inputs, objectives, quality criteria, cold-start behaviour and safety guarantees. Second, we propose a constraint-gated hybrid (CG-Hybrid) in which hard clinical constraints from a knowledge base define the admissible candidate set, and a fuzzy knowledge utility and a pairwise learning-to-rank model are fused only inside that set. Third, we evaluate the framework in a fully synthetic simulation of 2,000 patients and 120 lifestyle-recommendation items with five contraindication rules. Across five seeds, CG-Hybrid reached NDCG@5 = 0.884 0.005 with no contraindicated items in the top five, against 0.674 0.009 and 6.5 % unsafe items for an unconstrained pairwise ranker and 0.603 0.021 for a knowledge-only recommender. Using the same knowledge utility as a soft score without the gate still left 7.0 % contraindicated items, so safety came from the gate rather than from the knowledge utility itself. The guarantee held only as far as the knowledge base was complete: removing one rule raised the share of contraindicated items to 1.5 %. The gated hybrid concentrated recommendations in fewer categories than the unconstrained ranker; a simple category quota restored diversity at a cost in NDCG.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.01761": {
+            "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+            "authors": "Yang Cao, Wei Zhang",
+            "first_author": "Yang Cao",
+            "url": "https://arxiv.org/abs/2612.01761",
+            "pdf_url": "https://arxiv.org/abs/2612.01761",
+            "publish_date": "2026-12-01",
+            "abstract": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.01649": {
+            "title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
+            "authors": "Ruifeng Ren, Shaojie Zhu, Yudong Li, Jingsen Zhang, Yong Liu, Chengxiang Zhuo, Zang Li",
+            "first_author": "Ruifeng Ren",
+            "url": "https://arxiv.org/abs/2612.01649",
+            "pdf_url": "https://arxiv.org/abs/2612.01649",
+            "publish_date": "2026-12-01",
+            "abstract": "Generative recommendation increasingly represents items with hierarchical Semantic IDs (SIDs) and formulates next-item prediction as autoregressive token generation. While pretrained large language models (LLMs) have shown strong potential for SID-based recommendation, how they exploit the internal structure of SIDs remains insufficiently understood. In this work, we conduct a fine-grained analysis of hierarchical SIDs in LLM-based generative recommendation. We find that the advantage of pretrained LLMs is highly concentrated at early SID levels, which are both sufficient and necessary for recovering item semantics and are more critical for preserving behavior-relevant information. This observation motivates us to explicitly optimize early SID decisions through preference learning. However, we show that standard Direct Preference Optimization (DPO) is mismatched with autoregressive SID generation: suffix tokens introduce both margin-scale and gradient-direction interference, such that improvement of the critical decision cannot be guaranteed. To address this issue, we propose Critical-Branch Direct Preference Optimization (CB-DPO), which applies preference supervision directly at the first-divergence position of each preference pair, providing a cleaner optimization signal and guaranteeing an increase in the critical margin. Experiments on KuaiRec and KuaiRand-1K demonstrate the effectiveness of CB-DPO across both LLM-based and LLM-free generative recommendation models.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.01572": {
+            "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+            "authors": "Jinfeng Xu, Zheyu Chen, Ziyue Peng, Shuo Yang, Jinze Li, Jian Chen, Wenhao Yuan, Shujie Li, Victor Leung",
+            "first_author": "Jinfeng Xu",
+            "url": "https://arxiv.org/abs/2612.01572",
+            "pdf_url": "https://arxiv.org/abs/2612.01572",
+            "publish_date": "2026-12-01",
+            "abstract": "Generative recommender models represent items as discrete semantic IDs and generate recommendation lists as token sequences. This design makes item identifiers more than bookkeeping devices: they become the model-facing interface between a dynamic catalog and an autoregressive recommender. In continual environments, refreshing semantic IDs can improve adaptation to newly observed interactions, but it can also migrate the token targets of old and frequent items. Such migration perturbs historical sequences, weakens previously learned token-embedding alignment, and can waste substantial computation without proportional ranking gains. This paper studies \\emph{stability-constrained semantic ID evolution}, a continual recommendation problem that jointly optimizes ranking utility and interface migration cost. We first show that unconstrained semantic-ID evolution can create high support-weighted and head-item code churn, revealing a mismatch between code adaptivity and serving stability. We then propose SCOPE, a deployment-layer method that treats updated codes as candidates and selects only the migrations expected to improve recommendation while satisfying explicit stability constraints. SCOPE supports lightweight drift-based utilities and teacher-rank-aligned utilities, and admits budgeted selection with interpretable migration controls. On continual Amazon recommendation benchmarks, SCOPE improves H@10 and N@10 over full migration across the evaluated dataset-period comparisons, while reducing support-weighted churn by up to 82.7\\%, test-sequence position perturbation by 57.2\\%, and consistently suppressing migrations among high-support head items. These results suggest that continual generative recommendation should evaluate not only how well semantic IDs adapt, but also how reliably their token interface evolves.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.01219": {
+            "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+            "authors": "Cong Xu, Zihan Liao, Lingxiao Wei, Jun Wang, Wei Zhang",
+            "first_author": "Cong Xu",
+            "url": "https://arxiv.org/abs/2612.01219",
+            "pdf_url": "https://arxiv.org/abs/2612.01219",
+            "publish_date": "2026-12-01",
+            "abstract": "Residual Quantization (RQ) has been widely adopted for constructing item semantic IDs in generative recommendation. While previous efforts have focused on incorporating collaborative information through elaborate training objectives, the residual quantization strategy itself has rarely been examined. In particular, RQ still suffers from two fundamental limitations. (I) Hierarchy: residual quantization greedily encodes as much information as possible at each stage, yet provides no principled guarantee of the desired coarse-to-fine hierarchy. (II) Stability: RQ-based quantizers are known to be sensitive to codebook initialization and checkpoint cherry-picking, resulting in unstable performance and poor reproducibility. In this paper, we propose Structure Diffusion Quantization (SDQ), which interprets residual quantization stages as discretized graph diffusion at different time steps. SDQ offers three key advantages. First, based on Dirichlet energy, SDQ formally characterizes the common information encoded at each quantization stage, enabling an energy-guided hierarchical organization of semantic IDs. Second, it directly incorporates structural priors into quantization, facilitating collaborative information injection without elaborate loss designs. Third, it improves data utilization by providing broader supervision to code vectors on average, leading to more stable optimization and faster convergence. By enforcing forward--backward consistency in graph diffusion, SDQ-KMeans and SDQ-VAE substantially outperform their RQ-based counterparts in hierarchical structure, training stability, and downstream recommendation performance.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.01134": {
+            "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
+            "authors": "Wei Yang, Zihan Lin, Zhishan Jiang, Yiqun Chen, Yu Xia, Rui Zhong, Jiaxin Mao, Cheng Chen, Huan Ren",
+            "first_author": "Wei Yang",
+            "url": "https://arxiv.org/abs/2612.01134",
+            "pdf_url": "https://arxiv.org/abs/2612.01134",
+            "publish_date": "2026-12-01",
+            "abstract": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual understanding and personalized decision-making. However, richer recommendation evidence does not necessarily translate into better recommendations: relevant items may be overlooked during candidate selection, while retrieved items may remain under-ranked due to insufficient contextual preference modeling. This raises a central challenge for agentic multi-path recommendation: how to effectively coordinate heterogeneous recommendation evidence and translate it into personalized decisions. To address this challenge, we propose Agent-R, a multi-agent recommendation framework that connects two complementary processes: candidate consideration and contextual preference refinement. Specifically, a Planning Agent coordinates heterogeneous recommendation pathways to adapt candidate selection under a fixed budget, while a Ranking Agent leverages user memory, contextual information, and existing recommendation signals to refine personalized rankings. Extensive experiments across diverse recommendation domains demonstrate that Agent-R improves candidate coverage and ranking quality, achieving an average relative improvement of 17.8% in Recall@10 over the strongest multi-route fusion baselines. Further analyses reveal how candidate adaptation and contextual ranking contribute to final recommendations by discovering relevant items and refining personalized preferences.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.00886": {
+            "title": "The Limits of Recommender Systems",
+            "authors": "Mingsheng Zhang",
+            "first_author": "Mingsheng Zhang",
+            "url": "https://arxiv.org/abs/2612.00886",
+            "pdf_url": "https://arxiv.org/abs/2612.00886",
+            "publish_date": "2026-12-01",
+            "abstract": "Recommender systems affect welfare through product discovery and sellers' pricing incentives. In a market with costly sequential search, an increasing match-value hazard, and a concave inverse hazard, we characterize the full set of consumer-surplus and industry-profit pairs generated by quality-price softmax recommendations. Pure-quality and pure-price rules generate its finite boundary arcs; efficient high-quality search and zero-price search generate its limiting segments. Every payoff attained by a finite rule has a unique finite implementation. Consumer surplus is maximized at the efficient zero-profit endpoint, social welfare along the entire efficient segment, and industry profit on the pure-quality boundary. A positive temperature floor caps total responsiveness and replaces the limiting segments with a boundary curve of finite rules. Raising the floor contracts the welfare set. Maximal consumer surplus and maximal social welfare decrease continuously and strictly, while maximal industry profit decreases continuously and weakly. Consumer and social optima exhaust the response cap; an industry optimum can remain feasible with a slack cap, leaving maximal profit unchanged. Among consumer-optimal rules at a given floor, the largest quality weight yields the highest industry profit and social welfare.",
+            "primary_category": "econ.TH",
+            "code_url": "null"
+        },
+        "2612.00832": {
+            "title": "From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography",
+            "authors": "Zhichao Yang, Tianjiao Gu, Zhixuan Yan, Leida Li, Xiangfei Sheng, Pengfei Chen, Giuseppe Valenzise",
+            "first_author": "Zhichao Yang",
+            "url": "https://arxiv.org/abs/2612.00832",
+            "pdf_url": "https://arxiv.org/abs/2612.00832",
+            "publish_date": "2026-12-01",
+            "abstract": "Portrait photography is ubiquitous and has become an integral part of everyday life for recording moments and expressing emotions. Professional photographers can easily determine where to stand and how to pose by analyzing the shooting subject and environment, which is difficult for ordinary people. Recent advances in Multimodal Large Language Models (MLLMs) have demonstrated their potential for photography guidance. However, the extent to which advanced MLLMs lag behind professional photographers in portrait photography remains underexplored. To address the above challenges, we first contribute PortraitBench, a comprehensive benchmark for evaluating the capabilities of MLLMs in portrait photography Understanding and Recommendation. Specifically, PortraitBench-U assesses the capability of photographer-oriented visual understanding using question answering, including pose, orientation, lateral displacement, and depth. PortraitBench-R measures the capability of shooting recommendation through hierarchical comparisons with photographer-captured portraits across different levels of shooting difficulty. Based on PortraitBench, we further propose PortraitGuide, a unified understand-then-recommend framework that delivers both concrete textual suggestions and intuitive visual reference for portrait photography. A conditional tokenization mechanism is designed to identify aesthetic issues by considering subject physique and scene geometry, based on which a multi-objective generation scheme is proposed to derive posing and positioning recommendations. PortraitBench reveals the limitations of state-of-the-art MLLMs in portrait photography. Extensive experiments and comparisons also demonstrate the superiority of the proposed PortraitGuide.",
+            "primary_category": "cs.CV",
+            "code_url": "null"
+        },
+        "2611.41578": {
+            "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+            "authors": "Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao, Shuo Shang",
+            "first_author": "Yuxi Huang",
+            "url": "https://arxiv.org/abs/2611.41578",
+            "pdf_url": "https://arxiv.org/abs/2611.41578",
+            "publish_date": "2026-11-30",
+            "abstract": "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users' mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressive collaborative-semantic aligned framework for LLM-based generative POI recommendation, which captures the deep semantic association of POI category $\\rightarrow$ mobility intent $\\rightarrow$ behavioral pattern. AlignGPR introduces Dual Category-Collaborative Tokenization to encode category knowledge and collaborative signals into POI and user semantic identifiers (SIDs) via residual quantization. The resulting SID prefixes largely preserve category semantics, while collaborative signals enable fine-grained discrimination for autoregressive generation from user intent to specific POIs. AlignGPR further introduces Progressive Multi-level LLM Alignment, which extends the LLM vocabulary with SIDs and progressively aligns the LLM through concept-level index-language grounding, knowledge-level trajectory preference understanding, and task-level generative POI prediction. Experiments on three real-world datasets show that AlignGPR consistently outperforms the strongest baseline, improving MRR by up to 15.99% with only supervised fine-tuning on a 1.5B LLM.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.41409": {
+            "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+            "authors": "Yixuan Xu, Yuheng Chen, Fan Zhang, Hailin Liu, Zhixi Xiong, Chao Yang, Yang Xiang, Chenji Pan, Can Yang",
+            "first_author": "Yixuan Xu",
+            "url": "https://arxiv.org/abs/2611.41409",
+            "pdf_url": "https://arxiv.org/abs/2611.41409",
+            "publish_date": "2026-11-30",
+            "abstract": "Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported \"ghost\" tuples with plausible purchases. We introduce LAMP (Language-Aligned Multi-Intent Parallel Decoding), a single-pass generative recommender that preserves codeword coupling by scoring each candidate's complete ID under multiple learned intent slots before pooling via LogSumExp. During training, a soft winner-take-all mixture loss concentrates gradients on slots that better explain the observed target, while two training-only bidirectional language objectives -- next-title prediction and item-text-to-SID alignment through the shared code head -- anchor slot specialization in discrete code space at zero inference cost. Across three Amazon domains and three seeds, LAMP improves NDCG@10 by 25.0-29.9% over RPG; on the same Qwen3-0.6B backbone, it outperforms MiniOneRec-SFT-AR by 89.2-127.9% while cutting single-request p95 latency by 4.7x-11.9x and raising batched throughput by 13.4x-78.3x. Controlled ablations confirm that bidirectional grounding significantly widens the four-slot advantage over single-readout baselines across all three domains, while item-text alignment yields its largest lifts on low-frequency targets (+37.5-71.8%). LAMP further transfers to training-free SimHash IDs, improves on Toys from 0.6B to 4B parameters, and ranks a resampled one-million-item catalog in 24.0 ms at p95.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.41084": {
+            "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+            "authors": "Jingyu Li, Chenhao He, Qiuyi Xin, Pengcheng Zhang",
+            "first_author": "Jingyu Li",
+            "url": "https://arxiv.org/abs/2611.41084",
+            "pdf_url": "https://arxiv.org/abs/2611.41084",
+            "publish_date": "2026-11-30",
+            "abstract": "Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item's path supplies a ranking signal only at prefixes with competing continuations. We propose Jev-GR, which encodes a user's historical SIDs, their corresponding item descriptions, and the current prefix with a Qwen backbone and an OpenJev-initialized adapter. A depth-specific projection scores the valid next symbols from one shared prefix state. Supervised fine-tuning averages each target's loss over its branching positions, and beam search ranks unseen items by the cumulative log probabilities of their paths. On the Amazon Industrial and Scientific and Tools and Home Improvement (5-core) datasets, Jev-GR achieves Recall@20 of 0.0893 and 0.0453, respectively, compared with 0.0721 and 0.0349 for the strongest baseline on each dataset. Ablation study shows that Recall and NDCG fall on both datasets when the adapter is frozen or the loss is normalized by the full SID length.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.40864": {
+            "title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck",
+            "authors": "Danil Gusak, Evgeny Frolov",
+            "first_author": "Danil Gusak",
+            "url": "https://arxiv.org/abs/2611.40864",
+            "pdf_url": "https://arxiv.org/abs/2611.40864",
+            "publish_date": "2026-11-30",
+            "abstract": "Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field's hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting codes - as a past-present-future story. Our thesis is that these identifiers succeeded as an enabling interface, but not yet as a stable theory of item identity for recommendation: a single SID must simultaneously preserve behaviorally useful similarity, protect identity under head-tail skew, survive catalog drift, align with language-model generators, and remain decodable under production constraints. We organize the present literature around five recurring fractures - objective mismatch, identity-versus-sharing tension, static codes in dynamic settings, LLM alignment tax, and serving feedback into identifier design - and argue that SID utility is regime-dependent: model capacity, catalog scale, and interaction density jointly determine whether semantic structure helps or is redundant. We close with a research agenda centered on recommendation-native tokenization, adaptive identity, explicit alignment protocols, and co-design of tokenization with serving.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.40811": {
+            "title": "CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation",
+            "authors": "Daewon Gwak, Jaehyun Park, Hanvit Lee, Gyuwon Je, Jinhong Jung",
+            "first_author": "Daewon Gwak",
+            "url": "https://arxiv.org/abs/2611.40811",
+            "pdf_url": "https://arxiv.org/abs/2611.40811",
+            "publish_date": "2026-11-30",
+            "abstract": "Federated recommendation aims to build personalized recommendation models across distributed clients without collecting their raw interaction data on a central server. Effective federated collaboration requires sharing useful knowledge across heterogeneous clients. However, existing methods combine collaborative knowledge across clients without explicitly separating distinct behavioral patterns, potentially transferring irrelevant information while overlooking useful signals for a target client. Moreover, most learn such knowledge through iterative federated optimization, requiring repeated client-server rounds to update shared states. In this work, we propose CollabBank (Collaborative Memory Bank), a novel memory-based method that casts federated collaboration as retrieval over compact server-side memories. On the server, CollabBank first uses semantically rich item embeddings from a pretrained language model to construct a small shared basis of semantic item groups and distills collaborative evidence from client groups sharing similar semantic patterns into separate memories stored in a memory bank. Afterwards, when a target client sends a compact query, the server retrieves and combines query-relevant memories from the bank and returns a client-specific memory that complements local recommendation. Once the memory bank is constructed, each client retrieves its memory through a single round. Through extensive experiments, we show that CollabBank achieves strong accuracy against its competitors and validate the effectiveness of our collaborative memory design.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.40810": {
+            "title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+            "authors": "Junxiang Zeng, Haopeng Jin, Bingkang Shi, Tao Yu, Yifei Ma, Tianyu Zong, Zhenyu Guan, Hao Liu, Hongzhu Yi",
+            "first_author": "Junxiang Zeng",
+            "url": "https://arxiv.org/abs/2611.40810",
+            "pdf_url": "https://arxiv.org/abs/2611.40810",
+            "publish_date": "2026-11-30",
+            "abstract": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.",
+            "primary_category": "cs.CV",
+            "code_url": "null"
+        },
+        "2611.40349": {
+            "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+            "authors": "Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu",
+            "first_author": "Yuqing Liu",
+            "url": "https://arxiv.org/abs/2611.40349",
+            "pdf_url": "https://arxiv.org/abs/2611.40349",
+            "publish_date": "2026-11-30",
+            "abstract": "Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that positional encoding matters in semantic ID-based generative recommendation, and that directly inheriting it from the Transformer backbone is suboptimal. Our code and data are available at https://github.com/KevinC2015/SimPos.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.40294": {
+            "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
+            "authors": "Hongru Hou, Denghui Geng, Jinhui Huang, Zixi Liu, Zhitao Yin, Tiehua Mei, Weiyuan Li, Ao Xu, Hengrui Chen, Ganlin Xu, Jiaqing Liang, Deqing Yang",
+            "first_author": "Hongru Hou",
+            "url": "https://arxiv.org/abs/2611.40294",
+            "pdf_url": "https://arxiv.org/abs/2611.40294",
+            "publish_date": "2026-11-30",
+            "abstract": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve candidates and gather evidence for reranking. However, reliance on externally retrieved candidates and review evidence introduces two distinct failure modes in the retrieve-then-rerank pipeline: limited candidate exposure at retrieval and susceptibility to review-text manipulation during reranking. To systematically investigate these issues, we construct an Agentic Recommender Systems Benchmark, ARSBench, demonstrating that retrieval-stage diversity deficits constrain downstream brand and feature coverage, while injected attribute-free subjective text can manipulate product rankings. To address these issues, we propose Antidote, a defense harness designed for agentic recommender systems. It employs a Forage module to probe locally underrepresented features and broaden candidate exposure, alongside a Sieve module that consolidates attribute-grounded claims to limit evidence-volume amplification during reranking. Extensive experiments across a vanilla LLM and four agentic recommenders show that Antidote improves retrieval diversity and recommendation quality while mitigating ranking manipulation under review-text injection attacks.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.40045": {
+            "title": "Explainability-Guided History Distillation for Efficient Sequential Recommendation",
+            "authors": "Akash Pandey, Addrish Roy, Kanisha Shah, Akshat Shreemali, Dwipam Katariya, Swapnil Shinde, Amanda Ding, Kalanand Mishra, Pranab Mohanty",
+            "first_author": "Akash Pandey",
+            "url": "https://arxiv.org/abs/2611.40045",
+            "pdf_url": "https://arxiv.org/abs/2611.40045",
+            "publish_date": "2026-11-29",
+            "abstract": "Sequential recommendation models, spanning self-attention based Transformer architectures to state-space models, rely on processing complete interaction histories, incurring inference costs that scale with sequence length. While efficient attention variants and heuristic truncation mitigate this computational footprint, they overlook internal model attribution signals and neglect the efficiency gains achievable by distilling the raw interaction sequence itself. To bridge this gap, we propose explainability-driven sequence distillation, a retraining-free framework that leverages post-hoc attribution methods to score each interaction's predictive contribution. By retaining only the highest-scoring positions, our framework compresses user histories offline, enabling shorter sequences to accelerate online inference without altering underlying model parameters. Across four dataset configurations and four architectural paradigms, including autoregressive, bidirectional, state-space, and long-sequence backbones, Integrated Gradient-based sequence distillation preserves or improves ranking quality while substantially reducing inference GFLOPs, outperforming recency-based truncation by an average of 11.5% across all evaluated settings. Crucially, even on benchmarks with extreme temporal recency bias, our approach matches or exceeds recency truncation in the performance-efficiency trade-off, an advantage that widens under noisy input sequences. These findings demonstrate that post-hoc explainability, traditionally restricted to model interpretation, serves as a general, retraining-free principle for distilling raw input contexts and reducing online serving costs in sequential recommendation.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2611.39580": {
+            "title": "Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation",
+            "authors": "Yibiao Wei, Jie Zou, Weikang Guo, Xiao Ao, Chaoning Zhang, Yang Yang, Heng Tao Shen",
+            "first_author": "Yibiao Wei",
+            "url": "https://arxiv.org/abs/2611.39580",
+            "pdf_url": "https://arxiv.org/abs/2611.39580",
+            "publish_date": "2026-11-29",
+            "abstract": "Large Language Models (LLMs) have recently been introduced into graph-based recommendation to enhance the semantic understanding of traditional graph-based recommendation methods, typically by converting graphs into textual sequences. However, such methods still face two major challenges: (1) long input sequences exacerbate the Lost-in-the-Middle'' problem, causing the model to underutilize information in the middle of long contexts, (2) the multi-hop and multi-relational topological dependencies in graphs are linearized into sequential text, leading to semantic flattening and weakening structural modeling capacity. To address these limitations, we propose GTRec, a framework for multimodal LLM (MLLM)-based recommendation. To alleviate semantic flattening, we transform the MITG into a visual modality, which preserves global topology and complex graph dependencies beyond linearized textual sequences. To mitigate the Lost-in-the-Middle'' problem caused by long textual inputs, we introduce Cluster-based Graph Compression (CGC), which clusters semantically similar nodes into compact descriptions while preserving the core semantics of user interests. Finally, we design a multimodal prompt template that integrates visualized MITG and compressed text into MLLMs, enabling joint reasoning across modalities. Experiments on three datasets show that our method achieves state-of-the-art performance, validating its effectiveness in recommendation accuracy.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.39145": {
+            "title": "Towards Explainability with a Multi-Branch Gated and Cross-Attention Hybrid Rating Predictor Recommender System",
+            "authors": "Sina Heydari, Amirreza Abbasi, Mohsen Hooshmand, Amirhossein Dadashzadeh Taromi",
+            "first_author": "Sina Heydari",
+            "url": "https://arxiv.org/abs/2611.39145",
+            "pdf_url": "https://arxiv.org/abs/2611.39145",
+            "publish_date": "2026-11-28",
+            "abstract": "While recommender systems that combine collaborative embeddings with side features have achieved strong results on rating prediction, there remains a gap in improving prediction accuracy and robustness to sparse rating matrices, along with a need to explain how much each source contributes to a given prediction. To address these challenges, we propose a two-stage approach evaluated on MovieLens 100K and 1M. In the first stage, a Collaborative Attention Autoencoder (CAAE) learns user and movie embeddings. In the second stage, a predictor builds four interaction branches from these embeddings and the side features, and we compare two branch-aggregation mechanisms, an independent softmax gate (AFIN) and self-attention across branches before pooling (AFINca), each evaluated with frozen and fine-tuned encoders. Fine-tuned AFIN achieves the lowest RMSE, 0.9073 on ML-100K and 0.8497 on ML-1M, and cross-branch attention yields no accuracy gain. Branch-zeroing ablations show that AFIN's weights do not track branch importance, since the collaborative branch receives a middling weight yet zeroing it raises RMSE by about 17\\%. In AFINca, the weights align better with the ablation effects, but all effects are small and spread across branches. Branch weights should therefore be validated by intervention before being interpreted as importance. The source code is publicly available at: https://github.com/ComputationIASBS/RecSys.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2611.38795": {
+            "title": "SqlToViz: A Contract-Pinned, Portable Pipeline for Recommending Chartsfrom SQL Queries and Result Sets",
+            "authors": "Juan Manuel Castillo Pinto",
+            "first_author": "Juan Manuel Castillo Pinto",
+            "url": "https://arxiv.org/abs/2611.38795",
+            "pdf_url": "https://arxiv.org/abs/2611.38795",
+            "publish_date": "2026-11-28",
+            "abstract": "Chart recommenders usually start from a table, a corpus of charts, or a natural-language request. Many applications, however, hold only a SQL query and its result set. We describe SqlToViz, a pipeline that recommends one of ten base chart classes (expanded deterministically to twenty visualizations plus a table fallback) from the query text and the executed result. The pipeline is built around a frozen, versioned feature contract (16 lexical SQL features, 16 table-level data features, 28 per-column features), a small ONNX classifier, hard semantic con- straints that fail closed to a table, and cross-runtime parity fixtures so that Python, TypeScript and .NET implementations compute identical features. We report what has been measured: a leakage-audited synthetic benchmark; a held-out evaluation of 100 real queries against the agreement of LLM annotators (three models and one AI-filled workbook of unknown model, not independent of one another); an external evaluation on nvBench, whose labels are human- authored; a feasibility study of role supervision; and parity, latency and numerical-faithfulness measurements. There is no human validation of the recommendations: the reference of the 100-item evaluation is LLM agreement, which is not human judgement. On the external human-authored nvBench labels the experimental models are not validated and perform poorly on accuracy (0.249 for the shipped constrained model against 0.763 for always pre- dicting bar); only macro-F1 is above the baseline. We make no claim of novelty, of superiority over prior systems, or of agreement with human preferences, and the released models remain experimental candidates.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
         }
     }
 }
