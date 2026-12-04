@@ -2,11 +2,22 @@
 layout: default
 ---
 
-## Updated on 2026-12-03
+## Updated on 2026-12-04
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-03 | **RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation** | Guoming Li, Jian Yang, Junwei Pan, Shangyu Zhang, Yi Yang, Chao Zhou, Shudong Huang, Haijie Gu, Yifei Zhang, Menglin Yang | [Link](https://arxiv.org/abs/2612.04890) | N/A |
+| 2026-12-03 | **Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation** | Ji Dai, Zhuang Zhuang, Rongfeng Guo, Jie Chen, Quan Fang, Fei Pan | [Link](https://arxiv.org/abs/2612.04884) | N/A |
+| 2026-12-03 | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data** | Xiaotong Yu, Joshua Y. Kim, HaeJin Lee, Xumou Zhang, Corinne Caillaud, Kalina Yacef | [Link](https://arxiv.org/abs/2612.04820) | N/A |
+| 2026-12-03 | **CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users** | Hyeongjun Yun, Taesan Kim, Dongjoon Hong, Junui Hong, Jihoon Oh, Kijung Park, MinCheol Cho, Kihyuk Song, Jaegul Choo, Chung Park | [Link](https://arxiv.org/abs/2612.04785) | N/A |
+| 2026-12-02 | **Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders** | Weiqing He, Yassine Abbahaddou, Siyuan Gao, Kun Han, Jiaxiang Li, Xiangjun Fan, Fuchun Peng, Bojian Hou, Yi Yang | [Link](https://arxiv.org/abs/2612.04678) | N/A |
+| 2026-12-02 | **Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation** | Lele Chang, Chongwu Ruan, Kailun Zheng, Weiwei Zhang, Mingchen Cai, Jian Dong, Guanxing Zhang | [Link](https://arxiv.org/abs/2612.04447) | N/A |
+| 2026-12-02 | **Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs** | Hongxi Cui, Yijia Sun, Xuri Ge, Jiyuan Yang, Shiguang Wu, Zhumin Chen, Qiang Luo, Yiyu Wang, Ruiming Tang, Han Li, Xin Xin | [Link](https://arxiv.org/abs/2612.03849) | N/A |
+| 2026-12-02 | **Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking** | Damianos Galanopoulos, Andreas Goulas, Vasileios Mezaris | [Link](https://arxiv.org/abs/2612.03476) | N/A |
+| 2026-12-02 | **Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation** | Quang-Huy Nguyen, Duc-Hoang Pham, Huy-Son Nguyen, Cam-Van Thi Nguyen, Duc-Trong Le, Hoang-Quynh Le | [Link](https://arxiv.org/abs/2612.03416) | N/A |
+| 2026-12-02 | **Hierarchical Conditional Transition Memory for Generative Recommendation** | Mingjia Yin, Hao Wang, Xinrui Miao, Luankang Zhang, Yawen Li, Feijiang Li, Peiwen Li, Xin Li, Enhong Chen | [Link](https://arxiv.org/abs/2612.03251) | N/A |
+| 2026-12-02 | **Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation** | Hye-young Kim, Seongmin Park, Jongwuk Lee | [Link](https://arxiv.org/abs/2612.03208) | N/A |
 | 2026-12-01 | **Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study** | T. V. Afanasieva | [Link](https://arxiv.org/abs/2612.01939) | N/A |
 | 2026-12-01 | **BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation** | Yang Cao, Wei Zhang | [Link](https://arxiv.org/abs/2612.01761) | N/A |
 | 2026-12-01 | **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation** | Ruifeng Ren, Shaojie Zhu, Yudong Li, Jingsen Zhang, Yong Liu, Chengxiang Zhuo, Zang Li | [Link](https://arxiv.org/abs/2612.01649) | N/A |
