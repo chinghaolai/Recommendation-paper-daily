@@ -26399,6 +26399,72 @@
             "abstract": "Large Language Model (LLM)-enhanced Sequential Recommendation (SR) leverages rich item semantics to alleviate the long-tail problem. A prominent paradigm, LLM-as-Extractor, initializes item embeddings in SR models with LLM-generated representations, offering both efficiency and performance gains. However, existing methods have two limitations: (i) LLM semantics gradually deteriorate during behavior-driven training, and (ii) item-level representations fail to capture higher-level user intents shared across items and users, which can provide robust guidance under sparse interactions. To address these limitations, we propose Intent-guided semantic Regularization (IntReg), which leverages natural-language user intents as semantic guidance in training SR models. Specifically, IntReg first constructs a domain-specific intent pool. Each user sequence is then represented as a context-dependent mixture of intents, yielding a semantic distribution over candidate items. This distribution is kept frozen and used to regularize the collaborative prediction with sequence-adaptive strength, thereby preserving LLM semantics throughout behavior-driven SR training. Extensive experiments on four real-world datasets show that IntReg consistently outperforms existing LLM-as-Extractor models, achieving gains of up to 14.5% in N@10 overall and up to 22.4% in H@10 for tail items. The code is available at https://github.com/HyeYoung1218/IntReg.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.07840": {
+            "title": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
+            "authors": "Haobing Liu, Haishuo Han, Yanmin Zhu, Yanwei Yu, Ruobing Jiang, Nannan Xu",
+            "first_author": "Haobing Liu",
+            "url": "https://arxiv.org/abs/2612.07840",
+            "pdf_url": "https://arxiv.org/abs/2612.07840",
+            "publish_date": "2026-12-04",
+            "abstract": "Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent terminology) and reduce representation quality. To address these limitations, we propose LeadRec, an LLM-enhanced multi-hypergraph diffusion network. Specifically, an LLM-enhanced vector-quantized representation generation module transforms the representations output by the LLM into recommendation-oriented representations. A multi-view contrastive hypergraph convolution module jointly models high-order substitutable and complementary relationships and aligns different views through contrastive learning. A diffusion refinement module further improves the robustness of API representations to noise perturbations before recommendation. Extensive experiments on the real-world ProgrammableWeb dataset demonstrate that our method outperforms all compared methods.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07775": {
+            "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
+            "authors": "Zhe Li, Weiqin Yang, Bohao Wang, Haibo Xing, Tongya Zheng, Zulong Chen, Can Wang, Jiawei Chen",
+            "first_author": "Zhe Li",
+            "url": "https://arxiv.org/abs/2612.07775",
+            "pdf_url": "https://arxiv.org/abs/2612.07775",
+            "publish_date": "2026-12-04",
+            "abstract": "Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\\% of samples already go astray at the first token. While equipping decoding with a backtracking mechanism to step back from erroneous tokens is an intuitive remedy, realizing it in GR faces two primary challenges: backtracking probabilities are non-trivial to estimate, and explicit trial-and-error simulation incurs prohibitive latency while being incompatible with existing decoding strategies. To overcome these challenges, we propose \\textbf{BAD} (\\underline{\\textbf{B}}acktracking \\underline{\\textbf{A}}utoregressive \\underline{\\textbf{D}}ecoding), a plug-and-play and inference-efficient decoding framework. First, BAD freezes the pretrained backbone and attaches a lightweight backtracking head with $p$-aware reweighting to accurately estimate backtracking probabilities for high-forward-probability erroneous tokens. Second, BAD introduces implicit backtracking by modeling the step-wise backtracking process as a Markov chain and deriving a backtracking-aware forward probability from its closed-form stationary distribution, thereby avoiding sequential simulation while remaining fully compatible with standard decoding strategies such as beam search. Extensive offline evaluations across four datasets and three GR backbones demonstrate that BAD outperforms state-of-the-art baselines by an average of 4.44\\% with marginal overhead, and online A/B tests on a large-scale industrial platform confirm significant gains in key business metrics.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07549": {
+            "title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks",
+            "authors": "Liang Chen",
+            "first_author": "Liang Chen",
+            "url": "https://arxiv.org/abs/2612.07549",
+            "pdf_url": "https://arxiv.org/abs/2612.07549",
+            "publish_date": "2026-12-04",
+            "abstract": "Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relative gains in test normalized discounted cumulative gain (NDCG) range from 0.9% to 30.7%, with gains at all three seeds on every task. The value of separate scorers depends on the task and the model. On KuaiLive, a shared encoder with a history-aware output layer achieves nearly the same NDCG@20 as two separate scorers with about one quarter of their trainable parameters. On Twitch a different scorer for new streamers improves their ranks, while splitting LiveRec into two models lowers overall NDCG. These comparisons identify a low-cost baseline and show where modeling one group separately pays off.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07250": {
+            "title": "Interpretable Exercise Recommendation through Stochastic Control",
+            "authors": "Liam Cregg, John Lygeros",
+            "first_author": "Liam Cregg",
+            "url": "https://arxiv.org/abs/2612.07250",
+            "pdf_url": "https://arxiv.org/abs/2612.07250",
+            "publish_date": "2026-12-04",
+            "abstract": "We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+            "primary_category": "cs.CY",
+            "code_url": "null"
+        },
+        "2612.05912": {
+            "title": "The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification",
+            "authors": "Kaixiang Wang, Zhaojiacheng Zhou, Junjie Li, Jiong Lou, Jie Li",
+            "first_author": "Kaixiang Wang",
+            "url": "https://arxiv.org/abs/2612.05912",
+            "pdf_url": "https://arxiv.org/abs/2612.05912",
+            "publish_date": "2026-12-03",
+            "abstract": "In fixed-confidence ($δ$) $ε$-optimal policy identification, selecting a recommendation endogenously determines which alternatives must be refuted. Given $n$ free offline trajectories, standard two-stage methods commit to an offline-favored policy before online certification. Near the certification boundary $n = \\lfloor L/I + κ\\sqrt{L} \\rfloor$ ($L = \\log(1/δ)$, offline rate $I$), where stochastic log-likelihood deficits dominate, we establish the exact $\\sqrt{L}$-scale online episode complexity for horizon-$H$ partially covered tabular MDPs over the randomized Markov policy simplex. Through covered-face transport, zero-cost policy shifts reallocate historical evidence across failure branches, and residual-direction duality characterizes the optimal joint limit $c_J$. Preserving asymptotic offline-score optimality (\\textsc{AF}) incurs a universal \\emph{price of decoupling} $1 \\le c_{\\mathrm{AF}}/c_J \\le \\bar{d}/I \\le H\\log(1/p_{\\min})/I$ (for minimum transition probability $p_{\\min}$), which simplifies to $d_*/d_{\\mathrm{bal}}$ under a single residual direction. We prove this ceiling is independently sharp in $Θ(1/I)$ and $Θ(H)$, and design parameter-free \\textsc{AS-U-MIR} algorithms that match the optimal limits. Across $55{,}500$ certified trajectories, experiments confirm theoretical convergence and uncover a negative-transfer paradox: partial offline data inflates decoupled costs over $10\\times$, while joint learning improves monotonically.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.05834": {
+            "title": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
+            "authors": "Faisal Baber, Dmitry I. Ignatov, Majid Sohrabi",
+            "first_author": "Faisal Baber",
+            "url": "https://arxiv.org/abs/2612.05834",
+            "pdf_url": "https://arxiv.org/abs/2612.05834",
+            "publish_date": "2026-12-03",
+            "abstract": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user's own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user's own interaction history before any synthetic edge enters the training graph. HAFAR combines a four-category claim taxonomy (Supported, Contradicted, Unverifiable, Label-Unstable) built on an explicit evidence function, a per-user H-score, and a three-gate filter on user reliability, claim support, and cross-seed stability. On MovieLens-1M, naive augmentation raises Average Recommendation Popularity (ARP) by 62.1 units and lowers Long-Tail Coverage (LTC) by 0.025 (p < 0.001 for ARP), while normalised discounted cumulative gain (NDCG@10) rises by 0.009, so an accuracy-only comparison would select the harmful configuration. HAFAR removes 91.3% of the ARP increase, restores LTC to the no-augmentation level, and leaves NDCG@10 not significantly different from it (p = 0.45). On Amazon-Books, naive augmentation raises ARP by 17.7 units and lowers NDCG@10; the filtered condition reduces ARP below the baseline, but it also changes the item-selection rule and the training length, so we do not attribute that gain to filtering alone. In a three-period retraining simulation, the ARP excess of naive augmentation persists in every period on Amazon-Books and is confined to the first period on MovieLens-1M. The filter acts on the training data and needs no change to the recommender, although we evaluate LightGCN only.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
         }
     }
 }

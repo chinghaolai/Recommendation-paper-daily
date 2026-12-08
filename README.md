@@ -1,4 +1,4 @@
-## Updated on 2026-12-04
+## Updated on 2026-12-08
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,12 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-04 | **LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation** | Haobing Liu, Haishuo Han, Yanmin Zhu, Yanwei Yu, Ruobing Jiang, Nannan Xu | [Link](https://arxiv.org/abs/2612.07840) | N/A |
+| 2026-12-04 | **BAD: Backtracking Autoregressive Decoding in Generative Recommendation** | Zhe Li, Weiqin Yang, Bohao Wang, Haibo Xing, Tongya Zheng, Zulong Chen, Can Wang, Jiawei Chen | [Link](https://arxiv.org/abs/2612.07775) | N/A |
+| 2026-12-04 | **Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks** | Liang Chen | [Link](https://arxiv.org/abs/2612.07549) | N/A |
+| 2026-12-04 | **Interpretable Exercise Recommendation through Stochastic Control** | Liam Cregg, John Lygeros | [Link](https://arxiv.org/abs/2612.07250) | N/A |
+| 2026-12-03 | **The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification** | Kaixiang Wang, Zhaojiacheng Zhou, Junjie Li, Jiong Lou, Jie Li | [Link](https://arxiv.org/abs/2612.05912) | N/A |
+| 2026-12-03 | **HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems** | Faisal Baber, Dmitry I. Ignatov, Majid Sohrabi | [Link](https://arxiv.org/abs/2612.05834) | N/A |
 | 2026-12-03 | **RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation** | Guoming Li, Jian Yang, Junwei Pan, Shangyu Zhang, Yi Yang, Chao Zhou, Shudong Huang, Haijie Gu, Yifei Zhang, Menglin Yang | [Link](https://arxiv.org/abs/2612.04890) | N/A |
 | 2026-12-03 | **Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation** | Ji Dai, Zhuang Zhuang, Rongfeng Guo, Jie Chen, Quan Fang, Fei Pan | [Link](https://arxiv.org/abs/2612.04884) | N/A |
 | 2026-12-03 | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data** | Xiaotong Yu, Joshua Y. Kim, HaeJin Lee, Xumou Zhang, Corinne Caillaud, Kalina Yacef | [Link](https://arxiv.org/abs/2612.04820) | N/A |
