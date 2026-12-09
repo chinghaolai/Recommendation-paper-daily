@@ -2,11 +2,26 @@
 layout: default
 ---
 
-## Updated on 2026-12-08
+## Updated on 2026-12-09
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-07 | **RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation** | Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu | [Link](https://arxiv.org/abs/2612.12107) | N/A |
+| 2026-12-07 | **AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations** | Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov | [Link](https://arxiv.org/abs/2612.11559) | N/A |
+| 2026-12-07 | **Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking** | Fabian Lukassen, Christoph Weisser | [Link](https://arxiv.org/abs/2612.11364) | N/A |
+| 2026-12-07 | **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** | Wei Yang, Zihan Lin, Yiqun Chen, Xiao Zhang, Rui Zhong, Jiaxin Mao, Cheng Chen, Huan Ren | [Link](https://arxiv.org/abs/2612.11277) | N/A |
+| 2026-12-07 | **DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing** | Yunje Kang, Zae Myung Kim, Hyunji Jeong, Kwanghee Lee | [Link](https://arxiv.org/abs/2612.11029) | N/A |
+| 2026-12-07 | **A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems** | Tonmoy Hasan, Wenyu Gao, Razvan Bunescu | [Link](https://arxiv.org/abs/2612.10421) | N/A |
+| 2026-12-07 | **Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation** | Jingbing Wang, Zihan Liu, Yan Yan, Hongwei Wang, Guangtao Wang, Xia Zhang, Rui Luo, Yang Gao, Jiayi He, Jianyu Wang, Qi Guo, Xiangjun Fan, Yuanfeng Li, Luning Pan, Zhenheng Yang, Xuan Zou, Mingze Gao, Hongyu Xiong, Zhengyu Su | [Link](https://arxiv.org/abs/2612.10396) | N/A |
+| 2026-12-07 | **Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance** | Jiwon Jeong, Kyuil Sim, Hyeongyu Kang, Donghee Han, Jaewoo Lee, Taeyoung Yun, Mun Yong Yi, Jinkyoo Park | [Link](https://arxiv.org/abs/2612.10336) | N/A |
+| 2026-12-06 | **Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation** | Ruiying Liu, Dandan Chen, Jingyuan Liu | [Link](https://arxiv.org/abs/2612.09812) | N/A |
+| 2026-12-06 | **ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation** | Xiaolong Luo, Bo Liu, Zihao Huang, Shichao Zhang, Jingqi Ye, Fujun Han | [Link](https://arxiv.org/abs/2612.09496) | N/A |
+| 2026-12-06 | **MUSS: Multi-Attribute Unlearning for Safe and Scalable Drug Recommendation** | Qingxiong Yi, Yuyuan Li, Xiaohua Feng, Bowen Li, Junlin Liu, Xuyang Teng, Yanchao Tan, Qiang Zhao | [Link](https://arxiv.org/abs/2612.09419) | N/A |
+| 2026-12-05 | **Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia** | Dmitrij Żatuchin | [Link](https://arxiv.org/abs/2612.09228) | N/A |
+| 2026-12-05 | **TG-CLEA: A Triplet Graph Attention Network with Contrastive Learning for Next Basket Recommendation** | Somayeh Zamani, Hamed Talebi, Mohammad Aliannejadi, Roman Obermaisser | [Link](https://arxiv.org/abs/2612.08772) | N/A |
+| 2026-12-05 | **PAT: Popularity-Aware Tokenization for Generative Recommendation** | Yue Pan, Weiqin Yang, Bohao Wang, Xinyu Wang, Jing Cao, Jiawei Chen | [Link](https://arxiv.org/abs/2612.08742) | N/A |
+| 2026-12-05 | **Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation** | Jinfeng Xu, Zheyu Chen, Ziyue Peng, Zheng Lin, Jing Yang, Zhengru Fang, Shuo Yang, Jinze Li, Wenhao Yuan, Jian Chen, Victor Leung | [Link](https://arxiv.org/abs/2612.08653) | N/A |
 | 2026-12-04 | **LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation** | Haobing Liu, Haishuo Han, Yanmin Zhu, Yanwei Yu, Ruobing Jiang, Nannan Xu | [Link](https://arxiv.org/abs/2612.07840) | N/A |
 | 2026-12-04 | **BAD: Backtracking Autoregressive Decoding in Generative Recommendation** | Zhe Li, Weiqin Yang, Bohao Wang, Haibo Xing, Tongya Zheng, Zulong Chen, Can Wang, Jiawei Chen | [Link](https://arxiv.org/abs/2612.07775) | N/A |
 | 2026-12-04 | **Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks** | Liang Chen | [Link](https://arxiv.org/abs/2612.07549) | N/A |
