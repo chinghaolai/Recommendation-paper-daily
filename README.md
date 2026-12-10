@@ -1,4 +1,4 @@
-## Updated on 2026-12-09
+## Updated on 2026-12-10
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,11 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-09 | **Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation** | Jie Zhao, Dengwei Feng, Ziyu Guan, Cai Xu | [Link](https://arxiv.org/abs/2612.14249) | N/A |
+| 2026-12-08 | **A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network** | Naman Chawla, Rachna Jain | [Link](https://arxiv.org/abs/2612.13931) | N/A |
+| 2026-12-08 | **When the Best Items Disappear First: Availability Bias in Recommender Systems** | Wenjun Zhou, Pan Li, D. J. Wu | [Link](https://arxiv.org/abs/2612.13427) | N/A |
+| 2026-12-08 | **EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems** | Chenghao Yang, Junyi Bian, Haipang Wu, Qiang Wang, Jitao Sang | [Link](https://arxiv.org/abs/2612.13269) | N/A |
+| 2026-12-08 | **FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems** | Yuyuan Li, Kaixiang Li, Xiaohua Feng, Junjie Fang, Jiaming Zhang, Bowen Li, Tianyu Du, Qiang Zhao | [Link](https://arxiv.org/abs/2612.12929) | N/A |
 | 2026-12-07 | **RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation** | Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu | [Link](https://arxiv.org/abs/2612.12107) | N/A |
 | 2026-12-07 | **AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations** | Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov | [Link](https://arxiv.org/abs/2612.11559) | N/A |
 | 2026-12-07 | **Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking** | Fabian Lukassen, Christoph Weisser | [Link](https://arxiv.org/abs/2612.11364) | N/A |
@@ -386,7 +391,7 @@
 | 2026-09-25 | **Enriching Sequential Recommendation with Graph Laplacian Positional Embeddings** | Ekaterina Trushkova, Artur Gimranov, Anton Lysenko | [Link](https://arxiv.org/abs/2609.31253) | N/A |
 | 2026-09-25 | **AgentRecommender: LLM Agents Enable Customizable Recommender Systems on the User Side** | Ryoma Sato | [Link](https://arxiv.org/abs/2609.31166) | N/A |
 | 2026-09-25 | **SPADE: Escaping the Popularity-Similarity Frontier to Measure Serendipitous Recommendations** | Tobias Vente, Maarten Peirsman, Noah Daniëls, Hannu Toivonen, Bart Goethals | [Link](https://arxiv.org/abs/2609.31164) | N/A |
-| 2026-09-25 | **Dynamic Service Recommendation with Congestion-Dependent Joining: Near-Optimal and Constant-Factor Approximation Algorithms** | Yi-Chun Akchen, Sena Aslı Bozkurt, Chen-An Lin | [Link](https://arxiv.org/abs/2609.30812) | N/A |
+| 2026-09-25 | **Recommending Services to Congestion-Averse Customers: Near-Optimal and Constant-Factor Approximation Algorithms** | Yi-Chun Akchen, Sena Aslı Bozkurt, Chen-An Lin | [Link](https://arxiv.org/abs/2609.30812) | N/A |
 | 2026-09-25 | **RecToolBench: Benchmarking Recommendation-Specific Tool Orchestration under Fuzzy User Intent** | Xiao Chen, Yicheng Zhao, Yingying Wu, Zhendong Chu, Changyi Ma, Qingsong Wen, Xuan Song | [Link](https://arxiv.org/abs/2609.30717) | N/A |
 | 2026-09-25 | **Recommendation World Models for Future-State Control** | Jinfeng Xu, Zheyu Chen, Ziyue Peng, Jianheng Tang, Zheng Lin, Jing Yang, Puzhen Wu, Zheng Xing, Victor C. M. Leung | [Link](https://arxiv.org/abs/2609.30711) | N/A |
 | 2026-09-25 | **Component Benchmark: Hierarchical Model Profiling for Large-scale Recommendation Systems** | Dharak Kharod, Yuzhen Huang, Zhou Wang, Jackie Xu, Fuzail Khan, Jacky Zhou, Hao Yan, Lidong Zhao, Xizhou Feng, Yvonne Liu, Karthik Jayaraman, Praveen Ramachandran, Vishwa Karia, Yashasvi Makin | [Link](https://arxiv.org/abs/2609.30656) | N/A |
