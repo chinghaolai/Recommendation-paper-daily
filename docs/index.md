@@ -2,11 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026-12-10
+## Updated on 2026-12-11
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-10 | **How to Train Your Recommender: Ensuring Long-term Fairness** | Tahsin Alamgir Kheya, Thommen George Karimpanal, Mohamed Reda Bouadjenek, Sunil Aryal | [Link](https://arxiv.org/abs/2612.16045) | N/A |
+| 2026-12-10 | **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** | Yue Zhang, Jingyi Guan, Fei Jia, Hangjun Xu, Yucheng Liu, Vinodh Kumar Sunkara, Parsa Saadatpanah, Vijay Pappu | [Link](https://arxiv.org/abs/2612.15929) | N/A |
+| 2026-12-09 | **Geometric Signatures of Compounding Error in Sequential Recommendation** | Pervez Shaik | [Link](https://arxiv.org/abs/2612.14596) | N/A |
 | 2026-12-09 | **Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation** | Jie Zhao, Dengwei Feng, Ziyu Guan, Cai Xu | [Link](https://arxiv.org/abs/2612.14249) | N/A |
 | 2026-12-08 | **A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network** | Naman Chawla, Rachna Jain | [Link](https://arxiv.org/abs/2612.13931) | N/A |
 | 2026-12-08 | **When the Best Items Disappear First: Availability Bias in Recommender Systems** | Wenjun Zhou, Pan Li, D. J. Wu | [Link](https://arxiv.org/abs/2612.13427) | N/A |
