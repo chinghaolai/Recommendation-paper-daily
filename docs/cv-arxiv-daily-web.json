@@ -21518,12 +21518,12 @@
         },
         "2609.12842": {
             "title": "MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment",
-            "authors": "Xingyuan Mao, Alin Fan, Shichao Nie, Junfeng Zhang, Yan Xiao, Tao Luo, Xiaoyi Zeng",
-            "first_author": "Xingyuan Mao",
+            "authors": "Alin Fan, Xingyuan Mao, Shichao Nie, Junfeng Zhang, Yan Xiao, Jianan Yan, Tao Luo, Xiaoyi Zeng",
+            "first_author": "Alin Fan",
             "url": "https://arxiv.org/abs/2609.12842",
             "pdf_url": "https://arxiv.org/abs/2609.12842",
             "publish_date": "2026-09-11",
-            "abstract": "Multi-interest recommendation represents each user with multiple interest vectors for fine-grained candidate matching, yet it often suffers from interest collapse, where the learned interests converge to similar representations. We highlight the prevailing single-positive paradigm as one important factor behind this issue. Since each instance provides only one positive item, intents are optimized independently, potentially causing the same best-matching interest to be repeatedly updated toward different positives while leaving the others under-supervised. Moreover, existing methods rarely model how strongly a user activates each interest, leaving scores from different interest channels incomparable at inference. To address these problems, we propose MIMA, a Multi-Interest recommendation framework built on Multi-positive exclusive Assignment. MIMA groups items co-occurring within the same request into a positive set, generates complementary interests with a causal Transformer decoder, and exclusively assigns each positive to supervise a distinct interest via Hungarian matching, so that interest differentiation emerges from the training objective itself rather than auxiliary regularization. A lightweight routing module further estimates user-interest activation probabilities to calibrate scores across interest channels. Experiments on three public datasets and an industrial dataset show that MIMA consistently outperforms state-of-the-art baselines, and an online A/B test yields significant business gains.",
+            "abstract": "Multi-interest recommendation represents each user with multiple interest vectors for candidate retrieval. A single recommendation request can lead to several clicks. When each clicked item is assigned independently to its highest-scoring interest vector, several items from the same request can select the same vector. We propose MIMA, a Multi-Interest recommendation framework based on Multi-positive exclusive Assignment. MIMA encodes the user's history with a causal Transformer decoder and uses Hungarian matching during training to assign the positive items in each group to distinct interest vectors. When two clicked items favor the same interest vector, their scores against the remaining vectors help determine which item gets that match. At inference, a lightweight routing module weights the scores from each interest channel before merging the retrieved candidates. MIMA outperforms the evaluated baselines on three public datasets and a large-scale industrial dataset. A seven-day online A/B test also shows gains in both transaction count and transaction amount.",
             "primary_category": "cs.IR",
             "code_url": "null"
         },
@@ -26717,6 +26717,72 @@
             "publish_date": "2026-12-09",
             "abstract": "When sequential recommenders feed their predictions back into the input history, an initial ranking error can affect subsequent recommendations. We study how this error propagation changes the geometry of the model's hidden states. By replacing items in observed user sequences with counterfactual alternatives, we compare continuations that return to the observed sequence with those generated autoregressively. Across three Amazon Reviews categories, autoregressive continuations remain separated from the clean trajectories and show lower retrieval accuracy. Their hidden-state paths exhibit lower bending energy and greater straightness, while moving farther from clean reference states. Together with increased manifold detour ratios, these findings are consistent with trajectories that cut across the model's natural activation manifold. To measure how nearby contexts evolve, we extend Ollivier-Ricci curvature from static item neighbourhoods to distributions of counterfactual rollout endpoints, using optimal transport to compare these distributions. The resulting trajectory-level curvature is negative on average in all three categories, indicating that nearby contexts tend to produce more widely separated future distributions. Higher static curvature of recent-history items is associated with less expansive dynamics in two categories, with substantial variation across domains. These results characterize the geometry of compounding error and provide a framework for studying the stability of sequential recommendation.",
             "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.17106": {
+            "title": "Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems",
+            "authors": "Fehmican Aydemir, Jasmin Kareem, Martijn C. Willemsen",
+            "first_author": "Fehmican Aydemir",
+            "url": "https://arxiv.org/abs/2612.17106",
+            "pdf_url": "https://arxiv.org/abs/2612.17106",
+            "publish_date": "2026-12-10",
+            "abstract": "Personalized news recommender systems shape what information users encounter online, yet they often operate according to criteria that users cannot easily understand or control. Prior work has studied transparency and control mechanisms in recommender systems, but it remains unclear which of the two drives better user outcomes, and whether counterfactual explanations in particular support user agency. We investigate this through NewsFlow, a custom news recommender interface supporting counterfactual explanations and reading-history control. In a $2 \\times 2$ between-subjects design, we vary explanation and control features to evaluate their individual and joint effects on user satisfaction and engagement. We report a pilot study (N=70) that informed our design, followed by a main study (N=258) on Prolific. Combining self-report measures with behavioral interaction data, we model the relationships between perceived transparency, agency, personalization, trust, and satisfaction. Across both studies, we find converging evidence for the role of counterfactual explanations and control in shaping trust and transparency. Explanations increased users' sense of agency, which in turn drove perceived transparency, and transparency positively predicted both trust and satisfaction. Control showed the opposite pattern, reducing rather than enhancing transparency. Combining explanations with control further reduced satisfaction in the main study, but not in the pilot, possibly due to recommendation quality. These results suggest that explanations, more than control, should be prioritized to build trust in news recommender systems, and motivate future work on the role of recommendation quality and longer-term user behavior in explanation and control mechanisms.",
+            "primary_category": "cs.HC",
+            "code_url": "null"
+        },
+        "2612.16576": {
+            "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+            "authors": "Ziqi Chen, Mohamed Hammad",
+            "first_author": "Ziqi Chen",
+            "url": "https://arxiv.org/abs/2612.16576",
+            "pdf_url": "https://arxiv.org/abs/2612.16576",
+            "publish_date": "2026-12-10",
+            "abstract": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.16568": {
+            "title": "Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation",
+            "authors": "Ji-Yuan Lo, Chung-Chi Chen",
+            "first_author": "Ji-Yuan Lo",
+            "url": "https://arxiv.org/abs/2612.16568",
+            "pdf_url": "https://arxiv.org/abs/2612.16568",
+            "publish_date": "2026-12-10",
+            "abstract": "An item can recur while its associated action changes. Standard next-basket evaluation does not reveal whether a system retrieves such transitions or merely repeats predictable actions on familiar items. We study this distinction in signed financial recommendation, where both buying and selling are relevant targets. In a five-day broker-branch cohort, 99.70% of targets are previously observed assets, yet 44.85% of those targets switch their last recorded side. Switching remains common under stricter and sign-based target definitions, although below an entity-preserving null. Across ten systems, rankings by all-target and switch-target signed recall differ substantially (Kendall's $τ=-.200$, entity-bootstrap 95% CI $[-.333,-.111]$); three of the four strongest all-target systems fall below Random on switches. A retrieval--direction decomposition shows that their deficit arises chiefly after retrieving a switch asset, when assigning its side. We argue that signed recommendation should report all-target, continuation, and switch recall together with switch-asset retrieval and conditional direction accuracy.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.16555": {
+            "title": "AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems",
+            "authors": "Jianrui Hui, Zhi Cai, Chao Guo, Yao Yao, Aihua Wang, Jingyi Feng, Zhixiang Yang, Zijian Zhang, Youru Li",
+            "first_author": "Jianrui Hui",
+            "url": "https://arxiv.org/abs/2612.16555",
+            "pdf_url": "https://arxiv.org/abs/2612.16555",
+            "publish_date": "2026-12-10",
+            "abstract": "With recommendation systems on various platforms attracting an increasingly young user base, aligning user interests with age-appropriate regulation has become critical. However, existing approaches mainly devise filtering strategies for high-risk items, rather than leveraging prior knowledge to sufficiently explore user preferences for un-interacted items, leaving a gap between user interests and age-appropriate regulation. To address this issue, we propose AgeSafer, a novel model-agnostic framework for age-aware safe recommendation via age-appropriate regulation-guided data augmentation. Specifically, AgeSafer constructs an age-aware user profile from recent interactions and retrieves relevant safety rules based on the user's age, preference cues, and candidate-item risks. Furthermore, a pseudo-sample generator is trained using this prior knowledge to jointly evaluate preference relevance and age appropriateness for un-interacted user-item pairs, generating augmentation candidates for training recommendation backbones. Meanwhile, a bounded gating mechanism adaptively combines accuracy-oriented predictions from the backbone with safety-oriented predictions from the backbone augmented with the generated un-interacted user-item pairs. Extensive experiments on two real-world datasets demonstrate that AgeSafer consistently reduces exposure to age-inappropriate items across different backbones while maintaining recommendation accuracy.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.16498": {
+            "title": "Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation",
+            "authors": "Hongren Wang, Tianjun Wei, Yingpeng Du, Jie Zhang",
+            "first_author": "Hongren Wang",
+            "url": "https://arxiv.org/abs/2612.16498",
+            "pdf_url": "https://arxiv.org/abs/2612.16498",
+            "publish_date": "2026-12-10",
+            "abstract": "Utilizing LLMs to profile users has emerged as a promising paradigm for accurate recommendations. However, most existing methods rely on free-form profiling, which incurs massive computational cost and latency in both the training and inference phases. Specifically, exploring user profiles with reinforcement learning (RL) increases computational overhead across repeated rollouts, while the token-level autoregression of LLMs over millions of users further compounds these costs. Notably, we observe that user profiles summarized by LLMs are essentially \\emph{form-free} rather than semantic-free, they can be covered by a finite set of templates with cloze blanks. Motivated by this, we propose ClozeRec, a cloze-based personalized user profiling framework that enhances both effectiveness and efficiency across training and inference for recommendation. Specifically, our framework operates in two stages. First, we design an iterative process to distill a domain-aware template base from effective free-form profiles, comprehensively covering available profile attributes. Second, we use reinforcement learning to train a lightweight policy that selects a personalized subset of templates for downstream recommendation tasks. By exploiting the shared structure of template filling, we introduce a tree-attention rollout mechanism to accelerate training, as cloze-based templates share common prefixes across parallel profile generation while requiring shorter inputs. At inference, profiles are efficiently instantiated by populating the selected templates, avoiding costly autoregressive generation and its excessive high-bandwidth memory communication overhead. Extensive experiments on standard benchmarks demonstrate that ClozeRec not only drastically reduces computational cost but also outperforms state-of-the-art recommendation methods.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.16131": {
+            "title": "Experimental Reevaluation of the 68.75 keV $γ$-Ray Energy in $^{73}$Ge and Recommended Nuclear Data Value",
+            "authors": "Ethan Todd, Valentin Fondement, Alexander Kavner, Igor Jovanovic",
+            "first_author": "Ethan Todd",
+            "url": "https://arxiv.org/abs/2612.16131",
+            "pdf_url": "https://arxiv.org/abs/2612.16131",
+            "publish_date": "2026-12-10",
+            "abstract": "Understanding the response of radiation detectors to nuclear recoils is crucial for coherent elastic neutrino-nucleus scattering measurements and dark matter direct detection experiments. Recent measurements of the response of high-purity germanium to 255 eV$_\\mathrm{nr}$ nuclear recoils suggest a substantially higher-than-expected ionization yield in this low-energy regime. However, these results are directly dependent on a decades-old nuclear data value for the $γ$ ray corresponding to the $^{73}$Ge $7/2^+ \\rightarrow 9/2^+$ transition. We remeasure the $\\sim$68.75 keV $γ$ ray with a modern CdZnTe detector to avoid systematic effects that may have affected past reported measurements. We find a value of $68.7523 \\pm 0.0144$ keV and ultimately recommend a value of $68.7544 \\pm 0.0037$ keV for future nuclear data evaluations. The result suggests that the higher-than-expected sensitivity of germanium to low-energy recoils may be genuine and motivates future systematic studies of detector sensitivity to neutrinos and WIMP dark matter.",
+            "primary_category": "nucl-ex",
             "code_url": "null"
         }
     }

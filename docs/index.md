@@ -2,11 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026-12-11
+## Updated on 2026-12-14
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-10 | **Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems** | Fehmican Aydemir, Jasmin Kareem, Martijn C. Willemsen | [Link](https://arxiv.org/abs/2612.17106) | N/A |
+| 2026-12-10 | **Open-Ended Autonomous Model Research for Recommendation Systems** | Ziqi Chen, Mohamed Hammad | [Link](https://arxiv.org/abs/2612.16576) | N/A |
+| 2026-12-10 | **Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation** | Ji-Yuan Lo, Chung-Chi Chen | [Link](https://arxiv.org/abs/2612.16568) | N/A |
+| 2026-12-10 | **AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems** | Jianrui Hui, Zhi Cai, Chao Guo, Yao Yao, Aihua Wang, Jingyi Feng, Zhixiang Yang, Zijian Zhang, Youru Li | [Link](https://arxiv.org/abs/2612.16555) | N/A |
+| 2026-12-10 | **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation** | Hongren Wang, Tianjun Wei, Yingpeng Du, Jie Zhang | [Link](https://arxiv.org/abs/2612.16498) | N/A |
+| 2026-12-10 | **Experimental Reevaluation of the 68.75 keV $γ$-Ray Energy in $^{73}$Ge and Recommended Nuclear Data Value** | Ethan Todd, Valentin Fondement, Alexander Kavner, Igor Jovanovic | [Link](https://arxiv.org/abs/2612.16131) | N/A |
 | 2026-12-10 | **How to Train Your Recommender: Ensuring Long-term Fairness** | Tahsin Alamgir Kheya, Thommen George Karimpanal, Mohamed Reda Bouadjenek, Sunil Aryal | [Link](https://arxiv.org/abs/2612.16045) | N/A |
 | 2026-12-10 | **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** | Yue Zhang, Jingyi Guan, Fei Jia, Hangjun Xu, Yucheng Liu, Vinodh Kumar Sunkara, Parsa Saadatpanah, Vijay Pappu | [Link](https://arxiv.org/abs/2612.15929) | N/A |
 | 2026-12-09 | **Geometric Signatures of Compounding Error in Sequential Recommendation** | Pervez Shaik | [Link](https://arxiv.org/abs/2612.14596) | N/A |
@@ -459,7 +465,7 @@ layout: default
 | 2026-09-12 | **Safety as a Constraint: Fine-Tuning a LLM Recommender to Explain Itself** | Jiashu He, Emma Yanyang Kong, JJ Tan, David Fagnan | [Link](https://arxiv.org/abs/2609.13657) | N/A |
 | 2026-09-11 | **PCGNet: Unifying Shared and Specific Information for Fashion Matching Recommendations** | Shuiying Liao, P. Y. Mok | [Link](https://arxiv.org/abs/2609.13339) | N/A |
 | 2026-09-11 | **Middleware for Feed Recommendation in Practice: How Feed Creators Build, Maintain, and Sustain Custom Feeds on Bluesky** | Tony Zhou, Leijie Wang, Amy X. Zhang | [Link](https://arxiv.org/abs/2609.12958) | N/A |
-| 2026-09-11 | **MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment** | Xingyuan Mao, Alin Fan, Shichao Nie, Junfeng Zhang, Yan Xiao, Tao Luo, Xiaoyi Zeng | [Link](https://arxiv.org/abs/2609.12842) | N/A |
+| 2026-09-11 | **MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment** | Alin Fan, Xingyuan Mao, Shichao Nie, Junfeng Zhang, Yan Xiao, Jianan Yan, Tao Luo, Xiaoyi Zeng | [Link](https://arxiv.org/abs/2609.12842) | N/A |
 | 2026-09-11 | **Personalized and Trust-Aware Health Recommendation Policies for a Construction Workplace** | Atefeh Mollabagher, Yogesh Gautam, Houtan Jebelli, Parinaz Naghizadeh | [Link](https://arxiv.org/abs/2609.12679) | N/A |
 | 2026-09-11 | **Preference-Drift-Aware Subsequence Learning and Hierarchical Context Fusion for Long-Sequence Generative Recommendation** | Fei Li, Qingyun Gao, Jianzhe Zhao, Guibing Guo, Beibei Kong, Lei Cheng, Chengxiang Zhuo, Zang Li | [Link](https://arxiv.org/abs/2609.12556) | N/A |
 | 2026-09-11 | **OneLA: Scaling Linear-Attention Decoding to Large Beams in Generative Recommendation** | Xiangrui Yang, Cheng Peng, Yunfeng Zhao, Liang Zeng, Ao Hu, Jiawei Yang, Shengzhe Wang, Jingshan Lv, Xiao Liang, Chen Yang, Jiaqiang Liu, Yiming Qiu | [Link](https://arxiv.org/abs/2609.12399) | N/A |
