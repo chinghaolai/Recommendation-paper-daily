@@ -1,4 +1,4 @@
-## Updated on 2026-12-14
+## Updated on 2026-12-15
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,12 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-11 | **musicspace: Interactive Visualization of Music Recommendation Embedding Spaces** | Shober Akbari, Sebastian Kleber, Jonas Konzack, Mattis Schulte, Christoph P. Neumann | [Link](https://arxiv.org/abs/2612.18630) | N/A |
+| 2026-12-11 | **Is Point-of-Interest Recommendation Research Using the Right Data?** | Linus W. Dietz, Pablo Sánchez, Alejandro Bellogín | [Link](https://arxiv.org/abs/2612.18529) | N/A |
+| 2026-12-11 | **From Technical Fit to Contributor Fit: A Human Factor-Aware Approach to Open-Source Software Project Recommendation** | Shashiwadana Nirmani, Hourieh Khalajzadeh, Mojtaba Shahin, Xiao Liu | [Link](https://arxiv.org/abs/2612.17968) | N/A |
+| 2026-12-11 | **CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation** | Kyungkeon Chung, Hyejin Lee, Junyoung Park | [Link](https://arxiv.org/abs/2612.17860) | N/A |
+| 2026-12-10 | **Factorizing Sequences for Generative Recommendation** | Ahmad Bin Rabiah, Xiangyi Chen, Julian McAuley | [Link](https://arxiv.org/abs/2612.17611) | N/A |
+| 2026-12-10 | **R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training** | Xulong Tang, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili | [Link](https://arxiv.org/abs/2612.17565) | N/A |
 | 2026-12-10 | **Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems** | Fehmican Aydemir, Jasmin Kareem, Martijn C. Willemsen | [Link](https://arxiv.org/abs/2612.17106) | N/A |
 | 2026-12-10 | **Open-Ended Autonomous Model Research for Recommendation Systems** | Ziqi Chen, Mohamed Hammad | [Link](https://arxiv.org/abs/2612.16576) | N/A |
 | 2026-12-10 | **Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation** | Ji-Yuan Lo, Chung-Chi Chen | [Link](https://arxiv.org/abs/2612.16568) | N/A |
@@ -371,6 +377,7 @@
 | 2026-09-30 | **Recommendation Systems for Exploratory Data Tasks** | Anna Fariha, Whanhee Cho | [Link](https://arxiv.org/abs/2609.39412) | N/A |
 | 2026-09-30 | **RouteRec: Behavior-Guided Sparse Routing for Sequential Recommendation** | Junyeong Song, Jaemin Yoo | [Link](https://arxiv.org/abs/2609.39007) | N/A |
 | 2026-09-30 | **When LLM-Inferred User Context Adds Value in Production Streaming Recommendation** | Milad Sabouri, Neeraj Sharma, Sardar Hamidian, Shaghayegh Agah | [Link](https://arxiv.org/abs/2609.38999) | N/A |
+| 2026-09-29 | **MaLaCo: Masked Latent Completion for Efficient Generative Recommendation** | Meysam Alishahi, Daniel Varivoda, Jayant Sachdev, Hasan Pourmahmoodaghababa, Kaiyi Zhang, Yogananda Domlur Seetharama, Siddharth Pratap Singh, Chittaranjan Tripathy | [Link](https://arxiv.org/abs/2612.17464) | N/A |
 | 2026-09-29 | **Sense and Sensitivity: Benchmarking LLM Clinical Triage Recommendations with Physician Experts** | Abinitha Gourabathina, Haoran Zhang, Yuexing Hao, Walter Gerych, Marzyeh Ghassemi | [Link](https://arxiv.org/abs/2609.38600) | N/A |
 | 2026-09-29 | **AdaM-Rec: Adaptive Modality Routing for Multimodal Recommendation** | Honghao Fu, Jiacheng Chen, Manxi Lin, Junjun Zheng, Xiangheng Kong, Yiwei Wang, Xin Yu, Miao Xu, Yuning Jiang, Yujun Cai | [Link](https://arxiv.org/abs/2609.38455) | N/A |
 | 2026-09-29 | **VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents** | Yurong Hao, Wen Zhou, Guowei Guan, Tiantong Wu, Fuyao Zhang, Wei Yang Bryan Lim | [Link](https://arxiv.org/abs/2609.38270) | N/A |
@@ -480,6 +487,7 @@
 | 2026-09-09 | **Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records** | Jiyue Jiang, Yu Lei, Yitao Xu, Zikang Wang, Zhenyu Wang, Licheng Zong, Han Huang, Ziyi Li, Zhiyu Huo, Yuhan Chen, Jiayang Chen, Xiaodan Fan, Yu Li | [Link](https://arxiv.org/abs/2611.18615) | N/A |
 | 2026-09-09 | **Following the Preference, Missing the Optimum: Compliance Without Optimization in AI Housing Recommendation** | Hsuan Lo | [Link](https://arxiv.org/abs/2609.10856) | N/A |
 | 2026-09-09 | **An Efficient and Effective Agentic Group Shilling Attack on Recommender Systems** | Quoc Viet Nguyen, Trinh Pham, Viet Huynh, Hongzhi Yin, Quoc Viet Hung Nguyen, Bay Vo, Thanh Tam Nguyen | [Link](https://arxiv.org/abs/2609.09551) | N/A |
+| 2026-09-08 | **An Empirical Study of Intersectional Fairness and Bias Mitigation in Job Recommendation Systems** | Resmin Hossain, Stefania Zourlidou, Tai Le Quy, Frank Hopfgartner | [Link](https://arxiv.org/abs/2612.17352) | N/A |
 | 2026-09-08 | **Democracy Needs Reach: Political Equality, Online Speech, and Algorithmic Recommendation** | Etienne Brown | [Link](https://arxiv.org/abs/2609.09465) | N/A |
 | 2026-09-08 | **FINALLY: A Dataset Recommender System for Recommender-Systems Research** | Louis Owie | [Link](https://arxiv.org/abs/2609.08941) | N/A |
 | 2026-09-08 | **Structured Positive-Definite Optimal Control Synthesis of Closed-Loop Recommendation Systems over Social Networks** | Simone Mariano, Paolo Frasca | [Link](https://arxiv.org/abs/2609.08567) | N/A |

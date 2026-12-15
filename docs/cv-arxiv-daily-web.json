@@ -26784,6 +26784,94 @@
             "abstract": "Understanding the response of radiation detectors to nuclear recoils is crucial for coherent elastic neutrino-nucleus scattering measurements and dark matter direct detection experiments. Recent measurements of the response of high-purity germanium to 255 eV$_\\mathrm{nr}$ nuclear recoils suggest a substantially higher-than-expected ionization yield in this low-energy regime. However, these results are directly dependent on a decades-old nuclear data value for the $γ$ ray corresponding to the $^{73}$Ge $7/2^+ \\rightarrow 9/2^+$ transition. We remeasure the $\\sim$68.75 keV $γ$ ray with a modern CdZnTe detector to avoid systematic effects that may have affected past reported measurements. We find a value of $68.7523 \\pm 0.0144$ keV and ultimately recommend a value of $68.7544 \\pm 0.0037$ keV for future nuclear data evaluations. The result suggests that the higher-than-expected sensitivity of germanium to low-energy recoils may be genuine and motivates future systematic studies of detector sensitivity to neutrinos and WIMP dark matter.",
             "primary_category": "nucl-ex",
             "code_url": "null"
+        },
+        "2612.18630": {
+            "title": "musicspace: Interactive Visualization of Music Recommendation Embedding Spaces",
+            "authors": "Shober Akbari, Sebastian Kleber, Jonas Konzack, Mattis Schulte, Christoph P. Neumann",
+            "first_author": "Shober Akbari",
+            "url": "https://arxiv.org/abs/2612.18630",
+            "pdf_url": "https://arxiv.org/abs/2612.18630",
+            "publish_date": "2026-12-11",
+            "abstract": "Music streaming platforms like Spotify rely on complex recommendation algorithms that operate in high-dimensional embedding spaces, often creating a black box effect in which neither listeners nor artists can see how tracks are surfaced, ranked, or suppressed. This opacity allows platforms to quietly abuse these algorithms, as the years-long controversy over commissioned ghost artists and the alleged Perfect Fit Content program on Spotify shows, sustainably breaking users' trust in these systems. This paper presents musicspace, an attempt at restoring that trust by letting users directly interact with these abstract embedding spaces. Rather than a ranked feed of opaque suggestions, users are given a navigable map of the full musical embeddings, making regions that ranked systems tend to leave unseen, seen, turning algorithmic recommendation into an interactive, transparent experience explorable on their own terms.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.18529": {
+            "title": "Is Point-of-Interest Recommendation Research Using the Right Data?",
+            "authors": "Linus W. Dietz, Pablo Sánchez, Alejandro Bellogín",
+            "first_author": "Linus W. Dietz",
+            "url": "https://arxiv.org/abs/2612.18529",
+            "pdf_url": "https://arxiv.org/abs/2612.18529",
+            "publish_date": "2026-12-11",
+            "abstract": "Point-of-interest (POI) recommenders help users decide which landmarks, restaurants, and other venues to visit. They are typically developed on mobility data sets derived from location-based social networks or online review platforms. However, none of these data sets was collected for this purpose. Their coverage, user base, and the kinds of interactions they record are shaped by the platform that produced them. For instance, online reviews are mostly written after great or awful experiences. To expose the problem, we analyze six data sets widely used in travel planning or POI recommendation and separate the check-ins of travelers from those of locals with a simple, universal heuristic. We find that coverage is uneven: only a handful of destinations (i.e., metropolitan areas), almost all in North America, Europe, and Asia, pass one million interactions. The share of travelers in a destination depends more on the platform than on the place, and it hardly changes with the season. Travelers leave sparser and spatially tighter traces than locals, and this difference between user groups outweighs the effect of how touristic a destination is. Common $k$-core preprocessing shifts the balance further toward locals and, when applied per destination, removes nearly all travelers. Validating the share of travelers among each destination's users against official visitor statistics for 110 destinations yields only weak to moderate rank correlations, and the best-matching data set differs by continent. Taken together, these data sets offer a partial, platform-dependent picture of user behavior. We recommend that POI recommendation studies report who is in their data, treat travelers and locals separately, and be aware of the pitfalls of the data sets until more representative data becomes available.",
+            "primary_category": "cs.SI",
+            "code_url": "null"
+        },
+        "2612.17968": {
+            "title": "From Technical Fit to Contributor Fit: A Human Factor-Aware Approach to Open-Source Software Project Recommendation",
+            "authors": "Shashiwadana Nirmani, Hourieh Khalajzadeh, Mojtaba Shahin, Xiao Liu",
+            "first_author": "Shashiwadana Nirmani",
+            "url": "https://arxiv.org/abs/2612.17968",
+            "pdf_url": "https://arxiv.org/abs/2612.17968",
+            "publish_date": "2026-12-11",
+            "abstract": "Finding suitable open-source software (OSS) projects is challenging as the number of available repositories continues to grow. Existing OSS project recommendation systems primarily rely on contributors' historical activities and repository characteristics to identify suitable projects. However, considering technical aspects alone may not fully capture the range of factors influencing contributors' project selection decisions. Hence, we propose a human factor-aware OSS project recommendation approach that incorporates contributors' motivations and preferred team dynamics alongside technical factors. Building on the existing GHTRec recommendation approach, we introduce a human factor compatibility module informed by our previous empirical studies of OSS practitioners. We operationalise human factors as measurable repository characteristics extracted from GitHub features such as metadata, documentation, and commit histories. We evaluated the approach through a user study involving 23 software practitioners, comparing technical factor-based and human factor-aware recommendations. Overall, 47.82% of human factor-aware recommendations received high or very high relevance ratings, compared with 33.05% of technical factor-based recommendations. Similarly, 45.22% of human factor-aware recommendations received high or very high contribution likelihood ratings, compared to 25.22% of technical factor-based recommendations. These findings demonstrate how incorporating human factors can extend OSS project recommendations beyond technical matching and improve practitioners' perceived relevance and likelihood of contributing.",
+            "primary_category": "cs.SE",
+            "code_url": "null"
+        },
+        "2612.17860": {
+            "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+            "authors": "Kyungkeon Chung, Hyejin Lee, Junyoung Park",
+            "first_author": "Kyungkeon Chung",
+            "url": "https://arxiv.org/abs/2612.17860",
+            "pdf_url": "https://arxiv.org/abs/2612.17860",
+            "publish_date": "2026-12-11",
+            "abstract": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection with deterministic execution control and candidate compression. On MIMIC-IV, the strong harness raises Qwen3-1.7B candidate recall from 0.9105 to 0.9565 and reduces invalid-action terminations from 243 to zero. Direct recovery outperforms retries and duplicate blocking in retrieval. The strong harness also improves final medication-selection F1 over the minimal harness. Top-30 compression reduces mean selector input length by 63.0% but lowers candidate recall from 0.9565 to 0.8042. Deterministic planning offers lower latency and the highest candidate recall before compression, yet this advantage does not persist after compression or yield the highest final F1. With fixed evidence from the strong-harness planner, a Qwen3-1.7B selector improves admission-averaged F1 from 0.4465 after supervised fine-tuning (SFT) to 0.4931 after group relative policy optimization (GRPO). MIMIC-III evaluation shows similar patterns. The results show how deterministic execution control, evidence compression, and task-specific post-training can support agentic medication recommendation with small language models. Effective system design requires accounting for model capabilities and failure patterns.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.17611": {
+            "title": "Factorizing Sequences for Generative Recommendation",
+            "authors": "Ahmad Bin Rabiah, Xiangyi Chen, Julian McAuley",
+            "first_author": "Ahmad Bin Rabiah",
+            "url": "https://arxiv.org/abs/2612.17611",
+            "pdf_url": "https://arxiv.org/abs/2612.17611",
+            "publish_date": "2026-12-10",
+            "abstract": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.17565": {
+            "title": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+            "authors": "Xulong Tang, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili",
+            "first_author": "Xulong Tang",
+            "url": "https://arxiv.org/abs/2612.17565",
+            "pdf_url": "https://arxiv.org/abs/2612.17565",
+            "publish_date": "2026-12-10",
+            "abstract": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training loop. They provide limited support for real-time self-observation and intent-driven movement selection, while corrective feedback remains difficult to act on without interrupting practice. To address these challenges, we present R$^{3}$Coach, a multi-agent in-situ extended reality (XR) system for low-intensity fitness training. Inspired by the exercise-prescription framework in physical education, R$^{3}$Coach implements a training paradigm through three agents. The Reconstruction agent reconstructs the learner's body in real time for immediate self-awareness and in-situ comparison. Recommendation uses the learner's intent and pose to retrieve previewable movements matching evolving practice goals. Responsive Guidance grounds feedback in the learner's current state and generates executable corrective transitions toward the target movement. Our evaluations provide evidence of R$^{3}$Coach's usability and potential effectiveness in supporting low-intensity fitness training while maintaining practice continuity. Code will be released upon acceptance. https://github.com/XulongT/R3Coach",
+            "primary_category": "cs.HC",
+            "code_url": "null"
+        },
+        "2612.17464": {
+            "title": "MaLaCo: Masked Latent Completion for Efficient Generative Recommendation",
+            "authors": "Meysam Alishahi, Daniel Varivoda, Jayant Sachdev, Hasan Pourmahmoodaghababa, Kaiyi Zhang, Yogananda Domlur Seetharama, Siddharth Pratap Singh, Chittaranjan Tripathy",
+            "first_author": "Meysam Alishahi",
+            "url": "https://arxiv.org/abs/2612.17464",
+            "pdf_url": "https://arxiv.org/abs/2612.17464",
+            "publish_date": "2026-09-29",
+            "abstract": "Semantic-ID (SID) recommenders retrieve items by generating short discrete identifiers, but masked-diffusion decoding repeatedly processes every beam hypothesis through the full history backbone. We introduce masked latent completion (MaLaCo), which factorizes retrieval into a single bidirectional history-completion pass followed by trie-constrained SID generation with a small autoregressive head. Beam-dependent computation is therefore confined to the head. On one A100, at beam width 50, MaLaCo reduces amortized generation cost from $13.097$ to $0.526$ ms/query at batch $20$ ($24.9 \\times $) and single-request latency from $24.453$ to $9.984$ ms ($2.4 \\times $), despite a higher total parameter count relative to LLaDA-Rec, a leading generative retrieval baseline. Across four datasets, MaLaCo improves Recall@$k$ over LLaDA-Rec at every reported cutoff \\(k\\geq10\\), with larger gains at deeper cutoffs. It trades Recall@1 for stronger deep recall on Industrial & Scientific, Musical Instruments, and Video Games, while also improving Recall@1 on Arts, Crafts & Sewing. We further introduce a collision-aware SID construction pipeline combining balanced residual quantization, last-level deduplication, learned candidate refinement, and catalog-level assignment. Across all four catalogs, it reduces the excess-collision rate from \\(18.12\\%\\)--\\(31.04\\%\\) to at most \\(0.0122\\%\\). On an item-arrival partition of Arts, the method inserts the newest quarter of the catalog without changing existing identifiers or introducing new collisions. After recommender retraining, the extended vocabulary obtains \\(0.04526\\) Recall@10 versus \\(0.04598\\) after complete vocabulary refitting, a $1.6\\%$ relative shortfall. Together, these results position MaLaCo as an efficient, high-recall candidate generator with collision-aware and stably extensible semantic identifiers.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.17352": {
+            "title": "An Empirical Study of Intersectional Fairness and Bias Mitigation in Job Recommendation Systems",
+            "authors": "Resmin Hossain, Stefania Zourlidou, Tai Le Quy, Frank Hopfgartner",
+            "first_author": "Resmin Hossain",
+            "url": "https://arxiv.org/abs/2612.17352",
+            "pdf_url": "https://arxiv.org/abs/2612.17352",
+            "publish_date": "2026-09-08",
+            "abstract": "As automated job recommendation systems are increasingly adopted in recruitment processes, ensuring fair decision-making across diverse demographic groups has become a critical challenge. Existing research on fairness in job recommendation mainly focuses on single protected attributes, while often overlooking intersectional bias. This paper investigates intersectional fairness in transformer-based job recommendation systems using a recruitment dataset containing multiple demographic attributes, including gender, race, age group, and experience level. Fairness is evaluated using demographic parity, conditional demographic parity, and equal opportunity measures. In addition, several bias mitigation strategies are comparatively analyzed. Experimental results reveal that models appearing fair for individual protected attributes may still exhibit significant unfairness across intersectional demographic groups. Furthermore, while all investigated bias mitigation strategies improve fairness to varying degrees, category-aware pre-processing achieves the most consistent improvements across multiple fairness measures.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
         }
     }
 }
