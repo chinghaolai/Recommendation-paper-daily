@@ -1,4 +1,4 @@
-## Updated on 2026-12-17
+## Updated on 2026-12-18
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,10 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-16 | **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations** | Wenhan Gao, Sourabh Kulkarni, Shubhanshu Mishra, Wenjun Zhao, Alvin Chen, Jiarui Feng, Xiyuan Wang, Wenyu Wang, Luoshu Wang, Yao Wu, Zheng Wu, Nazanin Khosravani, Li Yu, Ke Pan, Haomin Yu, Chenglin Wei, Tao Jia, Dongqi Fu, Jerry Fu, Sri Reddy, Hong Li | [Link](https://arxiv.org/abs/2612.27628) | N/A |
+| 2026-12-16 | **Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation** | Diego Correa da Silva, Denis Robson Dantas Boaventura, Mayki dos Santos Oliveira, Eduardo Ferreira da Silva, Joel Machado Pires, Frederico Araújo Durão | [Link](https://arxiv.org/abs/2612.27576) | N/A |
+| 2026-12-16 | **STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation** | Yiming Che, Rajdeep Arora, Omid Memarrast, Ali Yaqoob, Sinduja Subramaniam, Evren Korpeoglu | [Link](https://arxiv.org/abs/2612.27439) | N/A |
+| 2026-12-15 | **Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates** | Lawrence Liu, Wenjie Hu, Renjie Jiang, Bin Kuang, Xuezhu Tian, Li Yu, Bin Ren, Maggie Wu, Songbin Liu, Peng Wu, Linna Du, Tianqi Lu, Ziliang Zhao, Xuhang He, Yuting Zhang, Rui Li, Qunshu Zhang, Ji Liu | [Link](https://arxiv.org/abs/2612.25623) | N/A |
 | 2026-12-15 | **A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning** | Cedric Pruski, Celia Da Costa Pereira, Marcos Da Silveira, Gabriele Marconi, Marie Gallais, Andrea G. B. Tettamanzi | [Link](https://arxiv.org/abs/2612.24647) | N/A |
 | 2026-12-14 | **Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis** | Tristan Naidoo, Neil Ferguson, Jose Camacho-Collados | [Link](https://arxiv.org/abs/2612.22583) | N/A |
 | 2026-12-14 | **RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation** | Yue He, Huangwei Chen, Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin, Zhu Zhu | [Link](https://arxiv.org/abs/2612.22478) | N/A |
