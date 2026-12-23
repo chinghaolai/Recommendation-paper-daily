@@ -22728,7 +22728,7 @@
         },
         "2609.37311": {
             "title": "ReMem: Rethinking Perception and Memory in Long-Context Recommendation Agents",
-            "authors": "Haohao Qu, Yongcheng Jing, Chun Hin Chan, Shanru Lin, Wenqi Fan, Dacheng Tao",
+            "authors": "Haohao Qu, Yongcheng Jing, Chun Hin Chan, Shanru Lin, Wenqi Fan",
             "first_author": "Haohao Qu",
             "url": "https://arxiv.org/abs/2609.37311",
             "pdf_url": "https://arxiv.org/abs/2609.37311",
@@ -24521,7 +24521,7 @@
         },
         "2611.02457": {
             "title": "Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration",
-            "authors": "Liangbo Ning, Siyuan Liang, Yi Zhou, Yifeng Zhang, Qing Li, Wenqi Fan, Dacheng Tao",
+            "authors": "Liangbo Ning, Siyuan Liang, Yi Zhou, Yifeng Zhang, Qing Li, Wenqi Fan",
             "first_author": "Liangbo Ning",
             "url": "https://arxiv.org/abs/2611.02457",
             "pdf_url": "https://arxiv.org/abs/2611.02457",
@@ -27322,6 +27322,204 @@
             "publish_date": "2026-10-09",
             "abstract": "Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulations per setting, our Simple Recommendation strategy achieved mean scores of 23.55, 23.65, and 23.03. We also introduced a more complex and stateful 3-player Dynamic Recommendation strategy, which achieved mean score of 24.59 with 77.0% perfect games; compared with 24.94 for a heuristic full-information benchmark. Our results show that positional distinctions among legitimate hints can support simple, compact, high-performing recommendation conventions that are possible for human players to master.",
             "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.36097": {
+            "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+            "authors": "Tao Jin, Guohao Wang, Zhengwei Gu, Zeyu Wang, Songtao Peng, Shanqing Yu, Qi Xuan, Xin Zheng",
+            "first_author": "Tao Jin",
+            "url": "https://arxiv.org/abs/2612.36097",
+            "pdf_url": "https://arxiv.org/abs/2612.36097",
+            "publish_date": "2026-12-22",
+            "abstract": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions. However, their attack-oriented design introduces two limitations: (1) during generator training, overly restrictive formulations of target-oriented objectives may distort the generator's learned preference structure, leading to unrealistic poisoning sequences; (2) during sequence generation, repeatedly selecting similar high-scoring items leads to homogeneous poisoning profiles. Together, these limitations reduce profile realism and diversity, thereby compromising both attack stealthiness and effectiveness. To address these challenges, we propose Co-optimized Refinement Poisoning (CoRePo), consisting of two components: Preference-Constrained Target Generation Optimization jointly trains the generator with the recommendation objective and a relaxed band-constrained attack objective that supports plausible next-item selection while limiting disruption to learned preferences. Controlled Candidate Refinement combines inter-sequence frequency penalization, representation-distance reranking, and target-aware validity filtering to reduce profile homogenization and promote target items across broader user preference groups. Experiments on three real-world datasets show that, with only 10% of user interaction sequences observable, CoRePo achieves a 48.81% average relative improvement in target-item HR@10 over the strongest baseline, with only a marginal impact on recommendation performance for genuine users.",
+            "primary_category": "cs.CR",
+            "code_url": "null"
+        },
+        "2612.36146": {
+            "title": "Scale-aware Identifiers for Generative Recommendation",
+            "authors": "Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang",
+            "first_author": "Peiyao Xiao",
+            "url": "https://arxiv.org/abs/2612.36146",
+            "pdf_url": "https://arxiv.org/abs/2612.36146",
+            "publish_date": "2026-12-22",
+            "abstract": "Generative recommendation predicts the next item by autoregressively generating its semantic identifier (SID), making SID construction critical to recommendation performance. Existing hierarchical SID methods commonly use residual quantization (RQ), where each level selects a codeword and directly subtracts it from the residual. This update ignores the projection magnitude along the selected codeword and can produce non-orthogonal, non-minimum-norm residuals, leading to redundant decomposition across levels. Therefore, we propose Scale-aware Residual Quantization (SRQ), which computes projection magnitudes and subtracts the selected codeword with its corresponding scale, yielding an orthogonal, minimum-norm residual. To use the continuous magnitudes for autoregressive generation, we discretize them into quantile-based magnitude tokens. Together with codeword tokens, they form Scale-aware Identifiers for Generative Recommendation (SIGER). Moreover, SIGER can be integrated into two-stage training, unified tokenizer-recommender training, and LLM-based post-training. Analysis shows that SIGER improves residual orthogonality and codebook utilization, reducing SID collision from $5.26\\%$ to $2.99\\%$ with codeword tokens alone and to $0.04\\%$ with $128$ magnitude bins. These identifier-level improvements translate into stronger recommendation performance: SIGER improves two-stage baselines by up to $9.6\\%$ Recall@5 and $9.9\\%$ NDCG@5, improves over unified baselines by up to $2.4\\%$ NDCG@5 on Beauty and $8.0\\%$ Recall@10 on Pet, and achieves the best performance on Office in the LLM-based setting. Further ablations on 2-level and code-only variants show that SIGER encodes semantic information more compactly and demonstrate the effectiveness of scale-aware decomposition.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.36042": {
+            "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+            "authors": "Sheldon Yu, Junda Wu, Hanling Wang, Zhouhang Xie, Zhendong Chu, Zhenwei Tang, Sizhe Zhou, Qianqian Tong, Sungchul Kim, Julian McAuley, Jiawei Han, Tong Yu",
+            "first_author": "Sheldon Yu",
+            "url": "https://arxiv.org/abs/2612.36042",
+            "pdf_url": "https://arxiv.org/abs/2612.36042",
+            "publish_date": "2026-12-22",
+            "abstract": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and input context can affect both ranking reliability and inference efficiency. We diagnose three Large Decision Models as zero-shot recommenders in sequential, conversational, and generative recommendation, comparing three ways of asking them against trained recommenders, text retrievers, and LLM prompting. Diagnostic experiments then vary item popularity, candidate order, context, item titles, and stated dislikes. On all three dialogue datasets, all three models outperform baselines, and they are fast because they read answer probabilities instead of generating text. They also break in clear ways: they rely on titles they already know, listwise choice favors the first candidate, and stated dislikes are recognized but only partly obeyed. Large Decision Models can already recommend and we show where to trust them and where not to.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.35385": {
+            "title": "Exploiting Complementary Item Information for Generative Recommendation",
+            "authors": "Zhongjin Zhang, Cong Fu, Jiazhi Xia",
+            "first_author": "Zhongjin Zhang",
+            "url": "https://arxiv.org/abs/2612.35385",
+            "pdf_url": "https://arxiv.org/abs/2612.35385",
+            "publish_date": "2026-12-21",
+            "abstract": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR$^2$, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through interleaved temporal-view interaction while retaining independent prediction spaces and incorporating dense refinement. Its reranker further exploits multi-view predictions by combining generation evidence with directly learned item-level relevance. In both generation and re-ranking, we observe that joint training may favor readily exploitable signals, limiting the utilization of other complementary pathways. To mitigate this issue, we introduce Learn-Before-Fuse (LBF), a training strategy that first establishes complementary predictive capabilities before introducing more readily exploitable signals for refinement. Extensive controlled experiments demonstrate the benefits of multi-view modeling, dense refinement, history-aware re-ranking, and LBF. Across ten public datasets, CVGR$^2$ improves mean Recall@10 by 23.06% over the strongest baseline.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.35210": {
+            "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+            "authors": "Kaifeng Guo, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xialong Liu, Peng Jiang, Qingpeng Cai, Xiangyu Zhao",
+            "first_author": "Kaifeng Guo",
+            "url": "https://arxiv.org/abs/2612.35210",
+            "pdf_url": "https://arxiv.org/abs/2612.35210",
+            "publish_date": "2026-12-21",
+            "abstract": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.34869": {
+            "title": "Marketing to Shopping Agents: When More Recommendations Lead to Fewer Authorised Orders",
+            "authors": "Mohammad Amin Abbasi, Farnaz Sadat Mirnezami",
+            "first_author": "Mohammad Amin Abbasi",
+            "url": "https://arxiv.org/abs/2612.34869",
+            "pdf_url": "https://arxiv.org/abs/2612.34869",
+            "publish_date": "2026-12-21",
+            "abstract": "Promoting one product to a shopping agent can cost a retailer sales across its range. An agent uses commercial information to compare offers and to establish whether a shopper's instructions permit a purchase. A cue that changes the preferred offer can displace an alternative whose terms were easier to verify. Conversely, evidence that resolves the last outstanding condition can enable a purchase without changing a single ranking. We integrate research on consideration, delegation and disclosure with studies of shopping agents, mapping seven commercial inputs to five decisions. Experiments document changes in selection. Few trace those changes through to authorised payment. We derive a condition for the reversal and show how a factorial experiment can estimate the value of verification for the shopping episodes in which a cue changes the winner. Six propositions explain how this value depends on the shopper's rule, the evidence already available, the agent's search behaviour and the possibility of asking for approval.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.34647": {
+            "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+            "authors": "Kwan Hui Lim, Aldy Gunawan, Carmen Kar Hang Lee",
+            "first_author": "Kwan Hui Lim",
+            "url": "https://arxiv.org/abs/2612.34647",
+            "pdf_url": "https://arxiv.org/abs/2612.34647",
+            "publish_date": "2026-12-21",
+            "abstract": "Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop. Once the trip starts, however, tourists are left to handle disruptions such as rain, growing queues, transit breakdowns, or user fatigue. We present AdaptTour, an agentic system that continues replanning after departure; its contribution is the overall control architecture. Mid-trip signals (weather, queue length, transit disruption, user fatigue, and free-text feedback) are fused into a single context snapshot, typed triggers pass through a debounced registry, and a replanner locks the executed prefix and re-optimises the tail, re-enforcing every constraint at each pass: money budget, accessibility, per-member vetoes and boosts, and carbon preference. The LLM is used only to score candidates, with a deterministic fallback for omitted candidates, and to generate the rationale presented to the traveller; selection, sequencing, routing, and constraint checking remain deterministic. Weather is live, while crowd, transit, and fatigue are simulated for the demonstration and explicitly labelled as such in the interface. The system provides a curated five-city catalogue of POIs (Singapore, Melbourne, London, New York, Paris), per-city fare tables, five travel modes, and OSRM-routed map polylines cached on disk for offline-capable visualisation. Source code, tests, and JSONL scenario traces are publicly available to support reproduction.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.34367": {
+            "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+            "authors": "Yuqi Lu, Jiayuan Ma, Jiajun Sun, Chenrui Wang, Jianrui Shi, Jing Li",
+            "first_author": "Yuqi Lu",
+            "url": "https://arxiv.org/abs/2612.34367",
+            "pdf_url": "https://arxiv.org/abs/2612.34367",
+            "publish_date": "2026-12-21",
+            "abstract": "Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning, where a single outcome-level advantage is broadcast to all tokens in a rollout. However, for hierarchical Semantic IDs (SIDs), such coarse-grained supervision can induce conflicting credit signals: incorrect suffix decisions may be reinforced by positive advantages, while correct prefix decisions may be suppressed by negative ones. To address this issue, we propose \\textbf{DG-HCA}, a Dual-Granularity Hierarchical Credit Assignment framework for reasoning-based generative recommendation. DG-HCA grounds policy optimization in retrieval feedback from Constrained Beam Search and decomposes credit at two complementary granularities. At the reasoning-trajectory level, Ranking-Driven Reasoning Credit evaluates trajectories according to their retrieval quality. At the SID-action level, Target-Path SID Credit performs relative credit assignment over hierarchical decisions along the ground-truth path, while Target-Path Recovery provides additional supervision when Beam Search deviates from the target SID. Extensive experiments on three public Amazon datasets demonstrate that DG-HCA achieves competitive recommendation performance and obtains the best NDCG@10 on all three datasets. Ablation studies further verify the effectiveness of SID-level credit assignment and Target-Path Recovery. These results highlight the importance of aligning reinforcement-learning credit with the structured generation process in reasoning-based generative recommendation.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.34311": {
+            "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+            "authors": "Ziyi Ni, Wangzi Yao, Zhiyu Pan, Zhiwei Fang, Changping Peng, Ching Law",
+            "first_author": "Ziyi Ni",
+            "url": "https://arxiv.org/abs/2612.34311",
+            "pdf_url": "https://arxiv.org/abs/2612.34311",
+            "publish_date": "2026-12-21",
+            "abstract": "When a compact user memory discards useful history, improving the downstream recommendation policy cannot directly recover that evidence. We study whether memory facets, instructions about which historical distinctions to retain, are a useful target of recommendation learning. Which historical distinctions are worth preserving depends on the domain, even after matching profile token budget and the total size of banks of domain-specific facets. We introduce MemVista to learn memory facets automatically from recommendation errors. Facets configure evidence extraction and profile synthesis, while the recommendation prompt remains fixed and never receives them. Evaluation covers twelve domains and six backbones. With GLM, MemVista outperforms Facets from pooled errors by 4.4 percentage points and Shuffled facets with matched total storage by 5.8 points. Target-aware diagnosis improves over Adaptive facets w/o correctness by 10.7 percentage points and Adaptive facets w/o target by 9.0 points. Frozen facets also improve direct summarization and an existing hierarchical memory manager without further search. A blinded, length-controlled exchange with strong reference memories directly tests the value of the additional retained evidence. Together, these results establish the empirical value of supervised content selection beyond domain priors, memory architecture, and ranking-policy adaptation.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.34300": {
+            "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+            "authors": "Mingming Ha, Jianxi Feng, Linxun Chen, Lei Liang, Guanchen Wang, Zhaojie Liu, BaoLin Ye, Xiao Liang, Yanan Niu, Han Li, Wenwu Ou",
+            "first_author": "Mingming Ha",
+            "url": "https://arxiv.org/abs/2612.34300",
+            "pdf_url": "https://arxiv.org/abs/2612.34300",
+            "publish_date": "2026-12-21",
+            "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 4-5x higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.34227": {
+            "title": "Preference Optimization for LLM-Native Music Recommendation",
+            "authors": "Yihan Wu, Longfei Yun, Zhuosheng Liu, Ziyun Xu, Fei Liu, Xuexin Ren, Yiting Kong, Mingze Gao, Guohao Xiao, Pengfei Wang, Xiangjun Fan, Wenjie Fu, Hong Yan, Haoran Liu, Junfeng Pan",
+            "first_author": "Yihan Wu",
+            "url": "https://arxiv.org/abs/2612.34227",
+            "pdf_url": "https://arxiv.org/abs/2612.34227",
+            "publish_date": "2026-12-21",
+            "abstract": "Recommending music for content creation is highly challenging due to extreme reward sparsity. To address this, we cast next-music recommendation as autoregressive generation over discrete Semantic IDs using a Llama-3.2-3B backbone, evaluating three post-training recipes from a shared SFT anchor: Direct Preference Optimization (DPO), Group Relative Policy Optimization (GRPO), and Self-Distillation Policy Optimization (SDPO). Testing on an industrial platform with hundreds of millions of users reveals that only DPO improves upon SFT at the decision-critical end, a result that holds under an alternate Semantic-ID codebook, and at roughly 7-16x lower computational training cost. Conversely, the on-policy options fail, and direct entropy and rollout-diversity measurements locate why: the low-entropy SFT anchor still samples distinct rollouts, but not rollouts a sparse reward can tell apart, so GRPO's group advantages vanish and SDPO's feedback-conditioned teacher never separates from its student. Interventions that manufacture sampling diversity without making it reward-bearing do not help and often collapse recall entirely. Ultimately, simple preference optimization stands as a much stronger default for sparse-reward generative recommendation than elaborate on-policy or distillation-based architectures.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.34193": {
+            "title": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation",
+            "authors": "Zesheng Li, Yudian Wang, Chengchang Pan, Honggang Qi",
+            "first_author": "Zesheng Li",
+            "url": "https://arxiv.org/abs/2612.34193",
+            "pdf_url": "https://arxiv.org/abs/2612.34193",
+            "publish_date": "2026-12-21",
+            "abstract": "A detail that varies little across product descriptions can determine what a user chooses next. Sequential recommenders that compress text embeddings before learning from behavior risk losing such details, especially for rare items with few interactions. We introduce DualSpec, which learns directed item relations before compression. A linear teacher uses the same coefficients to predict the next item and reconstruct the original language embeddings. The teacher can rank items directly, but each past item contributes a fixed score at a given position. We distill these scores into a neural student that also learns from observed choices how the influence of an item varies with its context. We test which semantic directions matter by fixing the student's initialization and varying the features available to the teacher. Restricting the teacher to the leading 128 of 3,072 principal components reduces long-tail NDCG@10 by 11.3% on Beauty and 5.4% on Toys. On both datasets, the remaining components alone outperform the leading 128 on rare targets. Across three Amazon categories, combining student and teacher scores improves NDCG@10 by 71.6% to 89.5% over the strongest baseline in each category. The student alone (DualSpec-Lite) retains 84% to 91% of these gains. On Yelp, adding teacher scores improves discovery of unseen items but lowers the ranks of repeat targets. This explains why the student achieves the highest NDCG while the combined model achieves the highest recall. Code is available at https://github.com/LIZESHENG13/DualSpec.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.34130": {
+            "title": "Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation",
+            "authors": "Jiandong Ding",
+            "first_author": "Jiandong Ding",
+            "url": "https://arxiv.org/abs/2612.34130",
+            "pdf_url": "https://arxiv.org/abs/2612.34130",
+            "publish_date": "2026-12-21",
+            "abstract": "Can reweighting similarity and popularity recover missed purchases after a long absence? We compare each purchased item with the full catalog on centroid similarity, density similarity, and popularity. If ten items dominate it, no strictly increasing fusion of these signals can rank it in the top ten. We call such targets blocked and the rest reachable. For shoppers returning after at least a year, 91.91-93.80% of targets are blocked across three H&M windows with fixed catalogs and pre-return popularity counts. We then study 19,444 held-out September shoppers using completed-window statistics. Of 1,040 reachable targets missed with equal weights on all three signals, 203 enter the top ten under at least one of four alternatives. A single setting chosen on earlier windows yields fewer hits than equal fusion. Updating item representations raises Hit@10 by 0.737 percentage points for kNN-popularity and 0.209 for equal fusion. With pre-return counts, the 95% interval for the equal-fusion gain includes zero. Targets that stay reachable contribute most to the kNN gain, while newly reachable targets contribute most to the equal-fusion gain. Our test identifies misses that require more than a change of weights.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.32797": {
+            "title": "How Many Training Runs Are Enough? Certifying Group-Disparity Decisions in Stochastic Recommenders",
+            "authors": "Xianghui Meng, Jionghao Lin",
+            "first_author": "Xianghui Meng",
+            "url": "https://arxiv.org/abs/2612.32797",
+            "pdf_url": "https://arxiv.org/abs/2612.32797",
+            "publish_date": "2026-12-20",
+            "abstract": "Retraining a recommender with different random seeds can change which user group appears to fare worst. A fixed run count alone does not establish whether an observed disparity reflects a difference in mean risk across retrainings. We introduce an audit that compares groups within each training run and certifies a prespecified conclusion only when every mean risk vector in a simultaneous confidence region supports it. Our analysis identifies a key determinant of the required run count: the variance of within-run risk differences relative to the squared distance from the decision boundary. We use pilot runs to plan an independent audit in two ways: Certified provides a finite-sample planning guarantee under the stated assumptions, while Guarded uses empirical calibration. Across 6,400 controlled trials, the audit certified no decisions with 50 runs per trial and 4,683 with 5,000 runs per trial. Certified issued 1,600 finite plans and Guarded issued 5,332, with no observed planning failures. Across 30 configurations from four recommender families, Guarded issued 20 plans, and independent audits confirmed all 20 conclusions. These evidence requirements can exceed practical limits: none of the 24 private-training workflows met an illustrative composed privacy limit of $\\varepsilon \\leq 16$.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.32030": {
+            "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+            "authors": "Xiaoyan Zhao, Xiang Li, Zipeng Zhan, Chunyuan Zheng, Yang Zhang, Weihao Liu, Haoxuan Li, Tat-Seng Chua",
+            "first_author": "Xiaoyan Zhao",
+            "url": "https://arxiv.org/abs/2612.32030",
+            "pdf_url": "https://arxiv.org/abs/2612.32030",
+            "publish_date": "2026-12-19",
+            "abstract": "Medication recommendation aims to support accurate, safe, and personalized prescribing from electronic health records (EHRs). Existing retrieval-augmented methods retrieve external evidence based on semantic relevance rather than its utility for medication decisions. As a result, clinically relevant evidence is often insufficient to distinguish among competing medications or resolve patient-specific uncertainty, limiting personalized decision-making. We therefore reformulate the task as a proactive deep-research process and propose MedDR, which plans patient-specific research objectives, iteratively acquires decision-oriented evidence, and generates evidence-grounded recommendations under drug-drug interaction (DDI) constraints. To train effective evidence acquisition, we introduce a necessity- and sufficiency-guided step-wise reward that measures the counterfactual contribution of each research step to the final medication decision and optimizes the research process with GRPO. Experiments on MIMIC-III and MIMIC-IV across four representative base recommenders demonstrate that MedDR consistently improves recommendation quality, maintains competitive medication safety, and produces evidence-grounded recommendations for personalized medication decisions. Our code is available at https://github.com/lixiang-222/MedDR.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.31943": {
+            "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+            "authors": "Gezheng Wen, Michael Cancino, Raviteja Anantha, Melissa Cha, Layne C. Price",
+            "first_author": "Gezheng Wen",
+            "url": "https://arxiv.org/abs/2612.31943",
+            "pdf_url": "https://arxiv.org/abs/2612.31943",
+            "publish_date": "2026-12-19",
+            "abstract": "Sequential recommender systems use a user's interaction history, such as clicks, views or purchases, to predict what the user will interact with next. They are commonly trained with a softmax that scores the observed next item against every other item in the catalog. For large catalogs containing millions of items, computing this full softmax is very expensive, so these models are usually trained against a small sample of negative items, i.e., other catalog items that the model learns to rank below the true next item. However, negatives drawn from a fixed distribution are usually too easy: the model already ranks them far below the target item, while informative hard negatives, which the model ranks near the top, are rarely sampled. In this paper, we present pool-and-resample training, where at each step, the model scores a large candidate pool without backpropagating through it, then samples the training negatives from that pool using importance resampling. The resulting loss is an importance-weighted approximation to the full softmax. We also propose rank-band, a resampling proposal that combines broad coverage of the pool with a small number of hard negatives. On two public e-commerce datasets, OTTO (1.86M items) and MegaMarket (1.66M items), pool-and-resample improves test Recall@20 over tuned gBCE by 18% and 32%, respectively. When given the same matrix-multiplication cost per training step, it also outperforms top-k selection from the same pool. Compared with full softmax, it improves Recall@20 by 4--5% while using less than a quarter of its training time, with MRR@20 comparable on OTTO and up to 5.4% lower on MegaMarket. Rank-band matches the Recall@20 of the classical score-proportional proposal while remaining stable in performance across various learning rates.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.31572": {
+            "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+            "authors": "Zhimei Chen, Mu Chen",
+            "first_author": "Zhimei Chen",
+            "url": "https://arxiv.org/abs/2612.31572",
+            "pdf_url": "https://arxiv.org/abs/2612.31572",
+            "publish_date": "2026-12-18",
+            "abstract": "AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is trustworthy only under a hidden premise, namely that the baselines received the same search effort as the method. The loop makes this premise fragile. It keeps editing and re-scoring the method while each baseline typically runs once at its defaults, and the report records the gain but not the number of trials behind each side. A gain obtained in this way can be leak-free, correctly measured and honestly reported, so existing audits of benchmark choice, leakage, metrics and post-hoc selection cannot tell how much of it was bought by search. The question is pressing because recommendation harnesses already feed such gains into papers and deployment decisions. To solve this problem, we present Tare, a budget-parity audit that reads the search budget of each side from the run's trace and re-scores the baseline at the method's budget with a reference curve estimated once per benchmark. It splits every claimed gain into an audited gain, a tuning deficit and a reporting gap. In a controlled study that replaces the agent with a scripted keep-if-better searcher, search asymmetry alone lets each of four recommenders on MovieLens-1M beat its own default by 2.48 to 3.20 NDCG@10 points after 20 trials. The audit brings these placebo gains to within 0.17 points of zero, and only 4 of 12 positive cross-family claims survive it. On Gowalla the inflation is smaller, and for one family the audit removes only 54% of a placebo gain, which marks the limit of a random-search reference. Our audit also provides insights into how automated research should account for effort, and its code and raw results will be made publicly available.",
+            "primary_category": "cs.CL",
+            "code_url": "null"
+        },
+        "2612.31426": {
+            "title": "WIRE: Enriching Knowledge-Aware Recommenders with an Externally Sourced LLM Channel",
+            "authors": "Fatma Nur Dumlupınar Keşir, Mustafa Taha Koçyiğit",
+            "first_author": "Fatma Nur Dumlupınar Keşir",
+            "url": "https://arxiv.org/abs/2612.31426",
+            "pdf_url": "https://arxiv.org/abs/2612.31426",
+            "publish_date": "2026-11-03",
+            "abstract": "An LLM-derived channel is only as informative as the text it was built from. In knowledge-aware recommendation that text is usually drawn from inside the system: the item fields a dataset provides, or the triples of its own knowledge graph. Such a channel adds no fact the system did not already hold, and cannot be built at all where no graph exists. WIRE (Web-sourced Item Representation Enrichment) assembles it from outside instead. Each catalogue item is resolved against six public Web services across the three catalogues, and a vision-language model describes the item's cover or poster, so that the channel carries content and imagery absent from the knowledge graph. It enters two GNN backbones under one protocol, one knowledge-aware and multi-view contrastive, the other knowledge-graph-free, at a point of entry treated as a variable, and every difference is judged against a noise floor measured per dataset. Both backbones improve beyond a per-dataset noise floor on the two sparser datasets, and within it on the densest; how much is available at all proves to be governed by interaction density. Imagery carries signal on its own but adds nothing once rich text is present. A cold-start gain, examined list by list, turns out to be a population prior rather than personalisation.",
+            "primary_category": "cs.IR",
             "code_url": "null"
         }
     }
