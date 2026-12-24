@@ -27521,6 +27521,28 @@
             "abstract": "An LLM-derived channel is only as informative as the text it was built from. In knowledge-aware recommendation that text is usually drawn from inside the system: the item fields a dataset provides, or the triples of its own knowledge graph. Such a channel adds no fact the system did not already hold, and cannot be built at all where no graph exists. WIRE (Web-sourced Item Representation Enrichment) assembles it from outside instead. Each catalogue item is resolved against six public Web services across the three catalogues, and a vision-language model describes the item's cover or poster, so that the channel carries content and imagery absent from the knowledge graph. It enters two GNN backbones under one protocol, one knowledge-aware and multi-view contrastive, the other knowledge-graph-free, at a point of entry treated as a variable, and every difference is judged against a noise floor measured per dataset. Both backbones improve beyond a per-dataset noise floor on the two sparser datasets, and within it on the densest; how much is available at all proves to be governed by interaction density. Imagery carries signal on its own but adds nothing once rich text is present. A cold-start gain, examined list by list, turns out to be a population prior rather than personalisation.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.37739": {
+            "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+            "authors": "Chengkai Liu, Jianling Wang, Kai Yin, Lingfeng Shi, James Caverlee",
+            "first_author": "Chengkai Liu",
+            "url": "https://arxiv.org/abs/2612.37739",
+            "pdf_url": "https://arxiv.org/abs/2612.37739",
+            "publish_date": "2026-12-22",
+            "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two conflicting preference dynamics: stable long-term preferences and volatile short-term interests. We propose PMFlow, a Personalized Multi-Flow matching framework for sequential recommendation that addresses both issues. PMFlow initializes generation from a Personalized Prior derived from the user's history, which shortens the flow trajectory, and models these dual preference dynamics with a Multi-Flow Architecture: a Global Preference Flow for long-term taste and an Instant Interest Flow for immediate, context-driven transitions. Fusing the two flows at inference balances historical consistency with immediate context. Experiments on four benchmark datasets show that PMFlow consistently outperforms state-of-the-art discriminative, diffusion-based, and flow-based baselines.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.36801": {
+            "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+            "authors": "Francesca Stefano, Francesco Zanichelli, Dietmar Jannach",
+            "first_author": "Francesca Stefano",
+            "url": "https://arxiv.org/abs/2612.36801",
+            "pdf_url": "https://arxiv.org/abs/2612.36801",
+            "publish_date": "2026-12-22",
+            "abstract": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
         }
     }
 }

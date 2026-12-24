@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026-12-23
+## Updated on 2026-12-24
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-22 | **Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation** | Chengkai Liu, Jianling Wang, Kai Yin, Lingfeng Shi, James Caverlee | [Link](https://arxiv.org/abs/2612.37739) | N/A |
+| 2026-12-22 | **B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems** | Francesca Stefano, Francesco Zanichelli, Dietmar Jannach | [Link](https://arxiv.org/abs/2612.36801) | N/A |
 | 2026-12-22 | **Scale-aware Identifiers for Generative Recommendation** | Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang | [Link](https://arxiv.org/abs/2612.36146) | N/A |
 | 2026-12-22 | **CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders** | Tao Jin, Guohao Wang, Zhengwei Gu, Zeyu Wang, Songtao Peng, Shanqing Yu, Qi Xuan, Xin Zheng | [Link](https://arxiv.org/abs/2612.36097) | N/A |
 | 2026-12-22 | **Large Decision Model and JEV as Recommender System: A Diagnostic Perspective** | Sheldon Yu, Junda Wu, Hanling Wang, Zhouhang Xie, Zhendong Chu, Zhenwei Tang, Sizhe Zhou, Qianqian Tong, Sungchul Kim, Julian McAuley, Jiawei Han, Tong Yu | [Link](https://arxiv.org/abs/2612.36042) | N/A |
