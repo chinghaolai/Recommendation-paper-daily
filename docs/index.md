@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026-12-24
+## Updated on 2026-12-28
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-24 | **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** | Fengshi Zhang, Cong Xu, Xiyan Ding, Wei Zhang | [Link](https://arxiv.org/abs/2612.41137) | N/A |
+| 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving** | Ruiyang Chen, Pingyi Huo, Zhuoran Song, Yihan Lu, Xiaolong Lin, Haozhe Jiang, Baolong Cui, Tingkai Wang, Xiaoyao Liang, Yunfei Du, Haibing Guan | [Link](https://arxiv.org/abs/2612.40988) | N/A |
+| 2026-12-24 | **Generalizable Generative Recommendation with Relationship-Aware Code Indices** | Jujia Zhao, Xinyu Lin, Suzan Verberne, Zhaochun Ren | [Link](https://arxiv.org/abs/2612.40566) | N/A |
+| 2026-12-23 | **Adaptive Calibration for Reliable Recommendations** | Nitin Bisht, Huan Huo, Xiuwen Gong, Guandong Xu | [Link](https://arxiv.org/abs/2612.38501) | N/A |
+| 2026-12-23 | **Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark** | Van Quoc Chuong Nguyen, Tong Chen, Hung Vinh Tran, Shazia Sadiq, Jie Wang | [Link](https://arxiv.org/abs/2612.38365) | N/A |
 | 2026-12-22 | **Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation** | Chengkai Liu, Jianling Wang, Kai Yin, Lingfeng Shi, James Caverlee | [Link](https://arxiv.org/abs/2612.37739) | N/A |
 | 2026-12-22 | **B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems** | Francesca Stefano, Francesco Zanichelli, Dietmar Jannach | [Link](https://arxiv.org/abs/2612.36801) | N/A |
 | 2026-12-22 | **Scale-aware Identifiers for Generative Recommendation** | Peiyao Xiao, Juan Zha, Zheng Li, Huiyuan Chen, Chaosheng Dong, Xiaoyu Lu, Kaiyi Ji, Haiyang Zhang | [Link](https://arxiv.org/abs/2612.36146) | N/A |
@@ -18,7 +23,7 @@ layout: default
 | 2026-12-21 | **Real-Time Adaptive Tour Recommendation with Agentic AI** | Kwan Hui Lim, Aldy Gunawan, Carmen Kar Hang Lee | [Link](https://arxiv.org/abs/2612.34647) | N/A |
 | 2026-12-21 | **DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation** | Yuqi Lu, Jiayuan Ma, Jiajun Sun, Chenrui Wang, Jianrui Shi, Jing Li | [Link](https://arxiv.org/abs/2612.34367) | N/A |
 | 2026-12-21 | **MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents** | Ziyi Ni, Wangzi Yao, Zhiyu Pan, Zhiwei Fang, Changping Peng, Ching Law | [Link](https://arxiv.org/abs/2612.34311) | N/A |
-| 2026-12-21 | **UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders** | Mingming Ha, Jianxi Feng, Linxun Chen, Lei Liang, Guanchen Wang, Zhaojie Liu, BaoLin Ye, Xiao Liang, Yanan Niu, Han Li, Wenwu Ou | [Link](https://arxiv.org/abs/2612.34300) | N/A |
+| 2026-12-21 | **UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders** | Mingming Ha, Jianxi Feng, Linxun Chen, Lei Liang, Guanchen Wang, Zhaojie Liu, Baolin Ye, Xiao Liang, Yanan Niu, Han Li, Wenwu Ou | [Link](https://arxiv.org/abs/2612.34300) | N/A |
 | 2026-12-21 | **Preference Optimization for LLM-Native Music Recommendation** | Yihan Wu, Longfei Yun, Zhuosheng Liu, Ziyun Xu, Fei Liu, Xuexin Ren, Yiting Kong, Mingze Gao, Guohao Xiao, Pengfei Wang, Xiangjun Fan, Wenjie Fu, Hong Yan, Haoran Liu, Junfeng Pan | [Link](https://arxiv.org/abs/2612.34227) | N/A |
 | 2026-12-21 | **DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation** | Zesheng Li, Yudian Wang, Chengchang Pan, Honggang Qi | [Link](https://arxiv.org/abs/2612.34193) | N/A |
 | 2026-12-21 | **Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation** | Jiandong Ding | [Link](https://arxiv.org/abs/2612.34130) | N/A |
@@ -48,7 +53,7 @@ layout: default
 | 2026-12-14 | **Mesoscopic Analysis for Opinion-Network Coevolution under Algorithmic Recommendation** | Junning Zhao, Kazutoshi Sasahara, Yu Chen | [Link](https://arxiv.org/abs/2612.22474) | N/A |
 | 2026-12-14 | **Automated Knowledge Graph Construction for Job Recommendation** | Roan Schellingerhout, Mesut Kaya, Toine Bogers, Francesco Barile, Nava Tintarev | [Link](https://arxiv.org/abs/2612.22270) | N/A |
 | 2026-12-14 | **Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning** | Yicong Li, Daheng Zhu, Cheng Chen, Kaize Shi, Shuaiqi Liu, Shuai Xu, Tianzi Zang | [Link](https://arxiv.org/abs/2612.22090) | N/A |
-| 2026-12-14 | **Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation** | Yuhao Ke, Hongsen Chen, Jingye Li, Xinbo Chen, Binquan Wu, Boyuan Li, Bin Deng, Xidi Cai, Shaowei Zhang, Qianli Ma | [Link](https://arxiv.org/abs/2612.21865) | N/A |
+| 2026-12-14 | **TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation** | Yuhao Ke, Hongsen Chen, Jingye Li, Xinbo Chen, Binquan Wu, Boyuan Li, Bin Deng, Xidi Cai, Shaowei Zhang, Qianli Ma | [Link](https://arxiv.org/abs/2612.21865) | N/A |
 | 2026-12-14 | **Personalized Visual Representation Alignment for Generative Multimodal Recommendation** | Seonwoo Choi, Kibum Kim, Chanyoung Park, Donghyun Kim | [Link](https://arxiv.org/abs/2612.21787) | N/A |
 | 2026-12-14 | **Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation** | Qiao Liang, Zhiguang Chen, Yue Yu, Nong Xiao | [Link](https://arxiv.org/abs/2612.21696) | N/A |
 | 2026-12-14 | **HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation** | Zhipeng Yi, Ruizi Wang, Chen Xu, Chuyuan Wang, Xiaoshuang Chen, Kaiqiao Zhan, Yongqi Liu, Wenjie Wang | [Link](https://arxiv.org/abs/2612.21573) | N/A |
@@ -79,6 +84,7 @@ layout: default
 | 2026-12-10 | **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** | Yue Zhang, Jingyi Guan, Fei Jia, Hangjun Xu, Yucheng Liu, Vinodh Kumar Sunkara, Parsa Saadatpanah, Vijay Pappu | [Link](https://arxiv.org/abs/2612.15929) | N/A |
 | 2026-12-09 | **Geometric Signatures of Compounding Error in Sequential Recommendation** | Pervez Shaik | [Link](https://arxiv.org/abs/2612.14596) | N/A |
 | 2026-12-09 | **Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation** | Jie Zhao, Dengwei Feng, Ziyu Guan, Cai Xu | [Link](https://arxiv.org/abs/2612.14249) | N/A |
+| 2026-12-08 | **PAIR: A Private Agentic Ideation Recommender** | Rafet Sifa | [Link](https://arxiv.org/abs/2612.38177) | N/A |
 | 2026-12-08 | **A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network** | Naman Chawla, Rachna Jain | [Link](https://arxiv.org/abs/2612.13931) | N/A |
 | 2026-12-08 | **When the Best Items Disappear First: Availability Bias in Recommender Systems** | Wenjun Zhou, Pan Li, D. J. Wu | [Link](https://arxiv.org/abs/2612.13427) | N/A |
 | 2026-12-08 | **EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems** | Chenghao Yang, Junyi Bian, Haipang Wu, Qiang Wang, Jitao Sang | [Link](https://arxiv.org/abs/2612.13269) | N/A |
