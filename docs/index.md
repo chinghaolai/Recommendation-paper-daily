@@ -2,11 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026-12-29
+## Updated on 2026-12-30
 ## Recommendation
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-28 | **Guaranteed Adaptive-K in Recommendations** | Nitin Bisht, Linjiang Guo, Guandong Xu | [Link](https://arxiv.org/abs/2612.45122) | N/A |
+| 2026-12-27 | **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** | Jie Li, Dudu Luo, Jiayang Niu, Ke Deng, Yongli Ren | [Link](https://arxiv.org/abs/2612.44000) | N/A |
+| 2026-12-27 | **DesignX: Coding and Generation for Recommendation-Based Visual Design** | Bin Xia, Jian Wang, Jiehui Huang, Wenhu Zhang, Chengyao Wang, Sitong Wu, Mingkang Zhu, Meng Chu, Zhao Wang, Yitong Wang, Changsheng Lu, Wenbo Li, Bei Yu, Jiaya Jia | [Link](https://arxiv.org/abs/2612.43775) | N/A |
+| 2026-12-27 | **Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation** | Cosimo Curri, Selma Jawhari Idrissi, Daniele Malitesta, Alejandro Ariza-Casabona, Nikos Kanakaris, Tommaso Di Noia, Fedelucio Narducci | [Link](https://arxiv.org/abs/2612.43341) | N/A |
+| 2026-12-27 | **Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach** | Heyu Chen, Junkang Wu, Guoqing Hu, Kexin Huang, Xiang Wang, Jiancan Wu | [Link](https://arxiv.org/abs/2612.43339) | N/A |
+| 2026-12-26 | **Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks** | Malihe Aliasgari, Mardhiat Ajetunmobi, Yousef Nejatbakhsh, Roya Nejatbakhsh | [Link](https://arxiv.org/abs/2612.43045) | N/A |
+| 2026-12-25 | **DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation** | Rishabh Misra | [Link](https://arxiv.org/abs/2612.42339) | N/A |
+| 2026-12-25 | **Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems** | Jing Gao, Zhi Cai, Ji-ao Zhang, Fangyuan Luo, Heng Deng, Fuzhen Li, Zhixiang Yang, Youru Li | [Link](https://arxiv.org/abs/2612.42006) | N/A |
+| 2026-12-25 | **Geo-Scenic Affect Coding: A Music Recommendation Method That Estimates the Atmosphere of a Scene from Location and Time** | Riku Hayashi, Asako Uraki, Yusuke Takahashi | [Link](https://arxiv.org/abs/2612.41899) | N/A |
+| 2026-12-25 | **GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation** | Dezhao Yang, Jingnan Bai, Xiping Ni, Yinxiao Yu, Xiaoshuang Chen | [Link](https://arxiv.org/abs/2612.41843) | N/A |
 | 2026-12-24 | **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** | Fengshi Zhang, Cong Xu, Xiyan Ding, Wei Zhang | [Link](https://arxiv.org/abs/2612.41137) | N/A |
 | 2026-12-24 | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving** | Ruiyang Chen, Pingyi Huo, Zhuoran Song, Yihan Lu, Xiaolong Lin, Haozhe Jiang, Baolong Cui, Tingkai Wang, Xiaoyao Liang, Yunfei Du, Haibing Guan | [Link](https://arxiv.org/abs/2612.40988) | N/A |
 | 2026-12-24 | **Generalizable Generative Recommendation with Relationship-Aware Code Indices** | Jujia Zhao, Xinyu Lin, Suzan Verberne, Zhaochun Ren | [Link](https://arxiv.org/abs/2612.40566) | N/A |
