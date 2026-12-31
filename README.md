@@ -1,4 +1,4 @@
-## Updated on 2026-12-30
+## Updated on 2026-12-31
 <details>
  <summary>Table of Contents</summary>
  <ol>
@@ -10,6 +10,9 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---|:---|:---|:---|:---|
+| 2026-12-29 | **Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization** | Yiyang Chen, Siyuan Du, Yanfeng Wang, Ya Zhang, Jiangchao Yao | [Link](https://arxiv.org/abs/2612.46991) | N/A |
+| 2026-12-29 | **A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity** | Phuong-Giang Vu, Hieu T. Nguyen, Phuong Le-Hong | [Link](https://arxiv.org/abs/2612.46741) | N/A |
+| 2026-12-29 | **Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation** | Lingli Ge, Fangyuan Li, Wei Liu, Pingsen Shi, Zi Wang, Hao Wei, Jiang Wu, Yuqiang Li | [Link](https://arxiv.org/abs/2612.45937) | N/A |
 | 2026-12-28 | **Guaranteed Adaptive-K in Recommendations** | Nitin Bisht, Linjiang Guo, Guandong Xu | [Link](https://arxiv.org/abs/2612.45122) | N/A |
 | 2026-12-27 | **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** | Jie Li, Dudu Luo, Jiayang Niu, Ke Deng, Yongli Ren | [Link](https://arxiv.org/abs/2612.44000) | N/A |
 | 2026-12-27 | **DesignX: Coding and Generation for Recommendation-Based Visual Design** | Bin Xia, Jian Wang, Jiehui Huang, Wenhu Zhang, Chengyao Wang, Sitong Wu, Mingkang Zhu, Meng Chu, Zhao Wang, Yitong Wang, Changsheng Lu, Wenbo Li, Bei Yu, Jiaya Jia | [Link](https://arxiv.org/abs/2612.43775) | N/A |
